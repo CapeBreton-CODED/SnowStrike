@@ -1,0 +1,45 @@
+{
+  "task": "SS-003",
+  "agent": "03-validation",
+  "role": "Validation and automation engineer",
+  "timestamp": "2026-12-31T16:53:38.5751646Z",
+  "ok": true,
+  "status": "baseline verified in isolated staging",
+  "summary": "147 of 147 Node tests passed. PC outputs matched the existing game byte for byte. Three offline viewports entered a solo match. All ten skills passed official validation and seven management tests passed.",
+  "outputs": [
+    "tools/regression.py",
+    "tests/test_regression.py",
+    "tests/test_skills.py",
+    "agents/03-validation.md",
+    "skills/",
+    "reports/regression-20261231T165032132307Z.json"
+  ],
+  "tests": {
+    "tests": 147,
+    "pass": 147,
+    "fail": 0,
+    "skipped": 0
+  },
+  "verification": {
+    "baseline": "reports/regression-20261231T165032132307Z.json",
+    "harness_attempt": "reports/regression-20261231T164825015961Z.json",
+    "harness_resolution": "System Chrome declined the disposable browser setup. The final runner uses a cached Playwright Chromium shell with an isolated browser context and network disabled. No game changes.",
+    "browser": "Chromium 156.0.8078.4",
+    "viewports": [
+      "1280x720 desktop",
+      "390x844 emulated touch",
+      "844x390 emulated touch"
+    ],
+    "visual": "A second isolated browser pass reproduced all three raw pixel digests from the static War Page interior and all three battle transitions. The animated game world lies outside the comparison.",
+    "multiplayer": "In-memory SQLite and loopback WebSocket coverage in the Node suite.",
+    "management_tests": 7,
+    "skills": "All 10 generated via the skill-creator initializer and validated by quick_validate.py. Parsed CLI examples against the management parser. Runtime discovery belongs to coordinator.",
+    "backup": "Read-only independent review of checkpoint 20261231-124534. Completion marker matched the manifest. Archive SHA-256 and all 1514 individual entry hashes matched. Every one of the 194 source, 43 asset and 97 release manifest file hashes matched the archived entry hashes."
+  },
+  "limitations": [
+    "The browser exercise covers static solo preparation and entry into a match. No physical touchscreen, controller, native app or live hosted game was tested.",
+    "No private player rows, scheduler writes, deployments or signed exports were used. The coordinator owns read-only database status and isolated restore checks.",
+    "The regression runner expects trusted source code, local dependencies, Node 24, npm and a cached Chromium binary. It is not a sandbox for untrusted code."
+  ],
+  "handover": "The coordinator owns SS-004. Compare build, visual and tests fields in the post-migration report with the successful baseline, retain the initial harness attempt and verify skill discovery before recording cutover."
+}

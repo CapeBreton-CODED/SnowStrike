@@ -1,0 +1,20 @@
+
+Use the following prompt to prepare a new development chat: 
+
+*************************************************************
+
+
+Initialize the Snowstrike Management System from:
+
+H:\cbcoded\GAMING\Snowstrike\Snowstrike-management
+
+Execute the snowstrike-bootstrap skill.
+
+Load the current project state, relevant requirements, outstanding tasks, agent assignments and latest verified development checkpoint.
+
+Use selective context retrieval instead of loading the entire historical conversation.
+
+Report any access blockers and prepare to resume development.
+
+
+***********************************************************

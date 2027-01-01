@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "role": "02",
+  "agent": "Infrastructure and data engineer",
+  "timestamp": "2026-12-31T16:52:03.222707Z",
+  "status": "tested",
+  "summary": "Rechecked 334 original files covering source, assets, releases and deployment code. Git state unchanged. Historical package archives passed CRC. Duplicate groups preserved. Release registration tested only in a disposable fixture.",
+  "inventory": {
+    "ok": true,
+    "expected": 334,
+    "scanned": 334,
+    "verified": 334,
+    "added": [],
+    "missing": [],
+    "changed": [],
+    "git_unchanged": true,
+    "counts": {
+      "SOURCE": 194,
+      "ASSET": 43,
+      "RELEASE": 97
+    }
+  },
+  "baseline_utc": "2026-12-31T16:48:12.024654Z",
+  "inventory_bytes": 463577854,
+  "historical_groups": 11,
+  "duplicate_groups": 5,
+  "checks": [
+    "Configured directories inspected on disk",
+    "Cloud Git status and commit history captured without remote URL",
+    "Worker provenance matched by archived worker file bytes only",
+    "Observed enabled boot and five-minute triggers",
+    "Observed local backup receipt status without reading player data",
+    "Fixture confirmed read-only preview, baseline protection, content drift, duplicate grouping, 14 rejected unsafe package entries, additive registration, version collision and release tamper detection"
+  ],
+  "limitations": [
+    "VPS and physical pre-sign-in execution unverified",
+    "No direct query of hosted records",
+    "Generated checks, dependency and toolchain folders summarized separately",
+    "Review package contents manually for embedded secrets before a future distribution"
+  ],
+  "next": "Keep the baseline unchanged. Recheck before future release registration."
+}

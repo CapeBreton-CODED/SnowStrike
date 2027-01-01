@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "timestamp": "2026-12-31T17:00:11+00:00",
+  "scope": "Local migration only",
+  "summary": "Local migration checks passed. 19 management tests run. 334 manifest files verified. Production parity and physical device testing excluded.",
+  "original": {
+    "ok": true,
+    "expected": 334,
+    "scanned": 334,
+    "verified": 334,
+    "added": [],
+    "missing": [],
+    "changed": [],
+    "git_unchanged": true,
+    "counts": {
+      "SOURCE": 194,
+      "ASSET": 43,
+      "RELEASE": 97
+    }
+  },
+  "archive_comparison": {
+    "ok": true,
+    "compared": 1513,
+    "changed_or_added": 0,
+    "missing": 0,
+    "cloud_git_unchanged": true
+  },
+  "private_history_verified": true,
+  "baseline": "reports/regression-20261231T165032132307Z.json",
+  "post_install": "reports/regression-20261231T165437320998Z.json",
+  "matched": {
+    "tests": true,
+    "build": true,
+    "visual": true
+  },
+  "management_tests": {
+    "run": 19,
+    "ok": true
+  },
+  "local_db": {
+    "ok": true,
+    "recovery": {
+      "ok": true,
+      "checks": {
+        "integrity": true,
+        "references": true,
+        "progress": true,
+        "transient_tables_empty": true,
+        "copy_matches_backup_receipt": true,
+        "unchanged_during_check": true,
+        "recent_success": true
+      },
+      "verified_at": "2026-12-31T16:58:56.096000+00:00",
+      "mode": "local read-only"
+    },
+    "task": {
+      "ok": true,
+      "enabled": true,
+      "boot": true,
+      "interval": true,
+      "unattended": true,
+      "last_ok": true
+    },
+    "hosted_database": "No connection opened"
+  },
+  "installed": {
+    "ok": true,
+    "installed": 0,
+    "expected": 25,
+    "planned": 0
+  },
+  "discovery": {
+    "ok": true,
+    "enabled": [
+      "snowstrike-asset-management",
+      "snowstrike-bootstrap",
+      "snowstrike-context-retrieval",
+      "snowstrike-database-validation",
+      "snowstrike-project-audit",
+      "snowstrike-project-recovery",
+      "snowstrike-regression-testing",
+      "snowstrike-release-management",
+      "snowstrike-session-handover",
+      "snowstrike-swarm-coordination"
+    ],
+    "missing": []
+  },
+  "knowledge_at_check": {
+    "ok": true,
+    "fts5": true,
+    "records": 431,
+    "counts": {
+      "agent": 6,
+      "architecture": 8,
+      "asset": 43,
+      "context": 4,
+      "conversation": 3,
+      "database": 6,
+      "decision": 6,
+      "dependency": 1,
+      "environment": 5,
+      "handover": 5,
+      "issue": 4,
+      "milestone": 5,
+      "recovery": 5,
+      "release": 112,
+      "requirement": 10,
+      "source": 194,
+      "state": 2,
+      "task": 5,
+      "test": 7
+    },
+    "history": 1,
+    "duplicate_file_groups": 59
+  },
+  "up_to_date": true,
+  "selective_retrieval": {
+    "War Page": true,
+    "snowman repair": true,
+    "startup backup": true
+  },
+  "compact_bootstrap": true,
+  "independent_role_files": 3,
+  "limitations": [
+    "No production-write or direct production row access",
+    "No physical devices, actual boot, remote match or VPS inspection",
+    "Native agent selection in a new chat unverified. Roles are registered by TASKS.json and project TOML."
+  ]
+}

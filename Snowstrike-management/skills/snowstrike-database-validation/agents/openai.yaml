@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Database Validation"
+  short_description: "Check Snowstrike backup and database health"
+  default_prompt: "Use $snowstrike-database-validation. Assess the Snowstrike recovery copy and distinguish what remains unknown about production."

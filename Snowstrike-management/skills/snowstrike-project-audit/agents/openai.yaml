@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Project Audit"
+  short_description: "Audit Snowstrike files and management health"
+  default_prompt: "Use $snowstrike-project-audit. Report file drift and verify the current Snowstrike inventory."

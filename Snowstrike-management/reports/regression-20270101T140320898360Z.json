@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "timestamp": "2027-01-01T14:03:20.898360+00:00",
+  "report": "reports/regression-20270101T140320898360Z.json",
+  "scope": "Disposable PC build, Node fixtures, loopback multiplayer and offline Chromium",
+  "limitations": "No physical devices, hosted matches, production player data or native signing",
+  "tests": {
+    "tests": 150,
+    "pass": 150,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "exit_code": 0
+  },
+  "build": {
+    "Snowstrike.html": {
+      "sha256": "59b6af35f55129aa8d41bfc622e4c33240f2ee8eb29a1ae3f3ad678f5abd0346",
+      "matches_existing": true
+    },
+    "SnowstrikeHost.cjs": {
+      "sha256": "e5d91538da3d648b190eaa88254fd7d3e0a6bab791c3af258efaf754168195bd",
+      "matches_existing": true
+    }
+  },
+  "visual": {
+    "browser": "156.0.8078.4",
+    "screens": [
+      {
+        "width": 1280,
+        "height": 720,
+        "touch": false,
+        "clip": {
+          "x": 175,
+          "y": 121,
+          "width": 931,
+          "height": 478
+        },
+        "sha256": "d81ca81632345dfa2d4ef2c0513a5018ba347d7bfcc2f6494543ee9472145af8",
+        "battleStarted": true,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "touch": true,
+        "clip": {
+          "x": 22,
+          "y": 181,
+          "width": 346,
+          "height": 482
+        },
+        "sha256": "37332519bd6e407264777a3670d0008245aebd7bfa0021b9013c249892a58081",
+        "battleStarted": true,
+        "errors": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "touch": true,
+        "clip": {
+          "x": 22,
+          "y": 73,
+          "width": 800,
+          "height": 242
+        },
+        "sha256": "f37258225eca706380d235776f5bffb839f67e54ac027e19196dce54fb0d9f96",
+        "battleStarted": true,
+        "errors": 0
+      }
+    ]
+  },
+  "commands": [
+    "npm run build",
+    "npm test"
+  ],
+  "game_source_version": "3.5.0",
+  "summary": "150 of 150 tests passed. PC builds match. Three offline viewports entered a solo match."
+}

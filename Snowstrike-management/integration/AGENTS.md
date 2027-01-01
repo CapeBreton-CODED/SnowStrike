@@ -1,0 +1,3 @@
+# Snowstrike project entry
+
+This is the release root. Keep existing packages and folder names intact. For development tasks, start with `Snowstrike-management/AGENTS.md` and the `snowstrike-bootstrap` skill. If skill selection is unavailable, read `Snowstrike-management/skills/snowstrike-bootstrap/SKILL.md` directly. Run `python -B Snowstrike-management/tools/manage.py bootstrap "specific task"` from here. Use `need_info.md` for unresolved access. The working source is separate and must be confirmed before edits. Read current instructions and inspect the assigned files before taking action. Do not treat this initialization as permission to change a game, database, service or release.

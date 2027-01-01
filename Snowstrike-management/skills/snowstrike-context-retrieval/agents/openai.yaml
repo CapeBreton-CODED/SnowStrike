@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Context Retrieval"
+  short_description: "Find sourced Snowstrike decisions and requirements"
+  default_prompt: "Use $snowstrike-context-retrieval. Find which evidence supports the current Snowstrike rules for the requested feature."

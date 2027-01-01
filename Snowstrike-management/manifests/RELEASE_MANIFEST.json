@@ -1,0 +1,810 @@
+{
+  "schema": 1,
+  "type": "RELEASE",
+  "created_utc": "2026-12-31T16:48:12.024654Z",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "root": "mirror",
+      "path": "Snowstrike-Source.zip",
+      "size": 3977063,
+      "modified_utc": "2026-12-31T01:18:37.210324Z",
+      "sha256": "4d58397970c234f28a35ba0bca8dd323d3e0c186093aed17c43f69588431dc06"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike-VPS.zip",
+      "size": 1697884,
+      "modified_utc": "2026-12-31T01:18:37.205323Z",
+      "sha256": "9e21f1c66853b0e655fb14c0f23f68983191b0e03c223f994a8145f9023a9d56"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike-Windows.zip",
+      "size": 21149783,
+      "modified_utc": "2026-12-31T00:37:46.564875Z",
+      "sha256": "c93fffd14efbfb7ee685bc67655a906a81aa24ea2598aa34eb990ea377ed264f"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike-iOS-Xcode.zip",
+      "size": 1832399,
+      "modified_utc": "2026-12-31T00:37:50.897850Z",
+      "sha256": "2530922f6d0f517f59d0138d507ebb5b1e52a63c593cb807d900262ab4b4dda9"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike.apk",
+      "size": 1614371,
+      "modified_utc": "2026-12-31T00:37:52.216756Z",
+      "sha256": "3114335b663c26dc602f4c2750851fd3f29dd5994a380963d3684088ec0a256d"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike.html",
+      "size": 3924440,
+      "modified_utc": "2026-12-31T00:37:34.723480Z",
+      "sha256": "ec7f90b1822ab5fafcd2c7295935a7c71d5ef83c389c9a3b91f8bb489fd5c1fe"
+    },
+    {
+      "root": "mirror",
+      "path": "SnowstrikeHost.cjs",
+      "size": 391367,
+      "modified_utc": "2026-12-31T00:37:52.362291Z",
+      "sha256": "31a3fa301004ac323b16bd2627bf2385e59c458f264a2074e73b3724decb5594"
+    },
+    {
+      "root": "mirror",
+      "path": "v1-offline/README.md",
+      "size": 5145,
+      "modified_utc": "2026-12-28T23:05:30.312576Z",
+      "sha256": "dffba1f560751015f7cbf0b279f6c63be41b7bbde97c1980ff8d6a26ef5ee70f"
+    },
+    {
+      "root": "mirror",
+      "path": "v1-offline/Snowstrike-Source.zip",
+      "size": 1086919,
+      "modified_utc": "2026-12-28T23:05:51.187661Z",
+      "sha256": "5dcaee9bb20a89905c76bb0985ad94f138ab219605b128a4ffda3bf0eed49635"
+    },
+    {
+      "root": "mirror",
+      "path": "v1-offline/Snowstrike.html",
+      "size": 3790009,
+      "modified_utc": "2026-12-28T23:05:31.664117Z",
+      "sha256": "1ba8a2d8575950ad67a00b3d5f49a15b1f4cf7e40f635b92ae47eeb10baf321e"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/README.md",
+      "size": 9173,
+      "modified_utc": "2026-12-29T12:01:24.064566Z",
+      "sha256": "25895aabb17493df321defd0dc2f46a5e173ebb9b9785855ffe28671f1baca2a"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/Snowstrike-Source.zip",
+      "size": 1141122,
+      "modified_utc": "2026-12-29T12:01:41.579616Z",
+      "sha256": "476069a798122e9afb6aa54db5af9cbf4837cbd7d3432cbcdafbbe944d962662"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/Snowstrike-Windows.zip",
+      "size": 20895336,
+      "modified_utc": "2026-12-29T12:01:42.744539Z",
+      "sha256": "5ab37062ba82d13d451f08f4d1deb0adc4cc090f03425cf1126a5a00f6db4db0"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/Snowstrike.html",
+      "size": 3815578,
+      "modified_utc": "2026-12-29T11:58:31.765247Z",
+      "sha256": "eb010dc839c7c455780b718a221d7c5b79fd1d36dc54af9105e2e845cc8c2fc0"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/SnowstrikeHost.cjs",
+      "size": 77071,
+      "modified_utc": "2026-12-29T11:58:31.775889Z",
+      "sha256": "18e721a747c6a840be4ab56d7e145aedea158f384979fda0afd0cb4855d142f2"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/README.md",
+      "size": 11473,
+      "modified_utc": "2026-12-29T12:12:30.738110Z",
+      "sha256": "5d6cefcb287cbaca78d7e3c3ab39bdabf09515b8ec7d3d6a66275da6c2816bbc"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/Snowstrike-Source.zip",
+      "size": 1164949,
+      "modified_utc": "2026-12-29T12:13:29.517178Z",
+      "sha256": "56331339a3c4505f86f40cbe4c799bb3a06731da00b2c5bab7c9b4510d69e702"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/Snowstrike-Windows.zip",
+      "size": 20901969,
+      "modified_utc": "2026-12-29T12:13:30.458638Z",
+      "sha256": "07e74c8c92b1ea39d83d72f9f794c035851a6897be8717e17fd8dd3d78a3c224"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/Snowstrike.html",
+      "size": 3825412,
+      "modified_utc": "2026-12-29T12:11:55.861677Z",
+      "sha256": "ac5150023e17a2f99e05eb91379fea87d25393135b20c9082ac184e64660cf73"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/SnowstrikeHost.cjs",
+      "size": 84438,
+      "modified_utc": "2026-12-29T12:11:55.877213Z",
+      "sha256": "fc19e1a171cf22faef3c1707104e4b4f4b25d13f15e6cbc4bb9fec691454c744"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps/README.md",
+      "size": 19808,
+      "modified_utc": "2026-12-30T01:09:41.641014Z",
+      "sha256": "8d3dd769c26c4615572ee587c32fc8037fe7c4eb94af06811c3e7a9540b0cb76"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps/Snowstrike-Source.zip",
+      "size": 3765000,
+      "modified_utc": "2026-12-30T01:10:43.592515Z",
+      "sha256": "0212770e19f3f02457f846a2c6a704c5e03b1dce80e8ff137f153313af7a01f5"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps/Snowstrike-Windows.zip",
+      "size": 21114529,
+      "modified_utc": "2026-12-30T01:10:43.366458Z",
+      "sha256": "3d14b253a3fe8bd71e6860c59de90067d22ca100a41521269133186d2c40435e"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps/Snowstrike-iOS-Xcode.zip",
+      "size": 1806992,
+      "modified_utc": "2026-12-29T20:05:52.090024Z",
+      "sha256": "3973caa5a7023d2821be14e84b449702c21679d2e55b3ae9b2ddb156231bf85e"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps/Snowstrike.apk",
+      "size": 1585699,
+      "modified_utc": "2026-12-29T20:05:50.626536Z",
+      "sha256": "1593946e6ef2681fc3fc83a0d5afaf55ddf75bdec6a0d6bcb185362ddd5ba7dc"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps/Snowstrike.html",
+      "size": 3860446,
+      "modified_utc": "2026-12-29T19:57:15.148713Z",
+      "sha256": "ec20aab558acbc38cdda623a423198be59010abb0742ee4c2c70157ca0ba0653"
+    },
+    {
+      "root": "project",
+      "path": "SnowStrike Ideas.txt",
+      "size": 5722,
+      "modified_utc": "2026-12-31T15:20:56.761517Z",
+      "sha256": "fba0ff098dc41feaf8d5965016aceb89c5a884abbceb394df3c0204174b5e812"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Play Snowstrike Online.url",
+      "size": 86,
+      "modified_utc": "2026-12-30T10:33:54.417071Z",
+      "sha256": "01e9f0250d227d5fd5c7f11569092e6bc285cc3c8bad0ce7bbaa8d6e79b3f9c7"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/README.md",
+      "size": 20798,
+      "modified_utc": "2026-12-30T10:33:54.421072Z",
+      "sha256": "098b943ebe1b15f2a7125f7a8ce14e6b7ef5957709510222fc8d40f3f3e77d2e"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snowstrike-Source.zip",
+      "size": 3785159,
+      "modified_utc": "2026-12-30T10:33:54.637222Z",
+      "sha256": "47ab023a31d3e56af3a16826353c4b7cde7b50fbd275d866fafaea89304b7787"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snowstrike-Windows.zip",
+      "size": 21117284,
+      "modified_utc": "2026-12-30T10:33:55.699096Z",
+      "sha256": "be4b7495369ddad1542b14a2f1a0c63c90fb5ec3d295183592af8edd86cec4a4"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snowstrike-iOS-Xcode.zip",
+      "size": 1810744,
+      "modified_utc": "2026-12-30T10:33:56.061695Z",
+      "sha256": "6b88dd9721f654954a27190a361d1271810dda25f8000798fb4f6026ba731ec1"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snowstrike.apk",
+      "size": 1593891,
+      "modified_utc": "2026-12-30T10:33:54.423073Z",
+      "sha256": "0c5f41658e321a94ab508fcffab147a22dce99e680dad3adc184790facfc66a2"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snowstrike.html",
+      "size": 3867737,
+      "modified_utc": "2026-12-30T10:33:54.420072Z",
+      "sha256": "88f68849519b413cce504db39fd5f9b8a3c6fa38807dccefbd2d8d9796d206b6"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Play Snowstrike Online.url",
+      "size": 86,
+      "modified_utc": "2026-12-30T09:12:22.898544Z",
+      "sha256": "01e9f0250d227d5fd5c7f11569092e6bc285cc3c8bad0ce7bbaa8d6e79b3f9c7"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/README.md",
+      "size": 20733,
+      "modified_utc": "2026-12-30T09:12:22.902545Z",
+      "sha256": "d4e06c76b026f8650423b91f1a976996ad6c2df39bb68d718e1950f559ceae6a"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Snowstrike-Source.zip",
+      "size": 3782719,
+      "modified_utc": "2026-12-30T09:12:23.118599Z",
+      "sha256": "f468b6f34319edfa049c2b910a34dde48860e6b6fabe49fe9dff468079411d9a"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Snowstrike-Windows.zip",
+      "size": 21117235,
+      "modified_utc": "2026-12-30T09:12:24.214017Z",
+      "sha256": "7d9cae039f66547520f28f71d95ba4f0028a94a68d339b5d1ed591f8b080d614"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Snowstrike-iOS-Xcode.zip",
+      "size": 1810768,
+      "modified_utc": "2026-12-30T09:12:24.585118Z",
+      "sha256": "3d5684e621af291516567714807ab1490043046b1912e91d5957872f24b9338b"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Snowstrike.apk",
+      "size": 1593891,
+      "modified_utc": "2026-12-30T09:12:22.904545Z",
+      "sha256": "df4992cc905f6ca4dd7ed93211d3b5f8c15fc0b581948e096cec3c00cf066674"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Snowstrike.html",
+      "size": 3867813,
+      "modified_utc": "2026-12-30T09:12:22.901545Z",
+      "sha256": "273c22ad31e8304a900514859c3b05fa6ed25e33ea68972eb60bfcdfe74a4f55"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/PC-TUNING.md",
+      "size": 2895,
+      "modified_utc": "2026-12-30T14:19:05.740453Z",
+      "sha256": "867b8e802235ce87eba86ff7e0331f338734eb974587095cd43e898d7fe78735"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Play Snowstrike Online.url",
+      "size": 86,
+      "modified_utc": "2026-12-30T14:19:05.734451Z",
+      "sha256": "01e9f0250d227d5fd5c7f11569092e6bc285cc3c8bad0ce7bbaa8d6e79b3f9c7"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/README.md",
+      "size": 24557,
+      "modified_utc": "2026-12-30T14:19:05.739452Z",
+      "sha256": "aa3b23ef23b5382be84c4948fb80adac7557a11e6ad328f7f5263304e7b94ff9"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike-Source.zip",
+      "size": 3818348,
+      "modified_utc": "2026-12-30T14:19:05.968012Z",
+      "sha256": "2a47b8673594dc6efe49e3c2e9e01ddaeebd1fa47222ee0b8101c2b166cf611b"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike-Windows.zip",
+      "size": 21126305,
+      "modified_utc": "2026-12-30T14:19:07.055980Z",
+      "sha256": "42cdfefef3d5bfcef9fdcbc8054c2fe297283896b271897a6fe064d8898873a0"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike-iOS-Xcode.zip",
+      "size": 1814010,
+      "modified_utc": "2026-12-30T14:19:07.426077Z",
+      "sha256": "88ac3a28279417128c9360d768972a399d7347589c0d4d0ab26460d25e426b09"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike.apk",
+      "size": 1597987,
+      "modified_utc": "2026-12-30T14:19:05.747455Z",
+      "sha256": "d81cda2d74aeebdc642adca2f2bdb035a07f24d2379775528bba73b5f9a8f1cb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike.config.js",
+      "size": 1629,
+      "modified_utc": "2026-12-30T14:19:05.742453Z",
+      "sha256": "b9b8cc086e307a48bfcda74f53a5278a7b878254369290390fbc9c72176557db"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike.html",
+      "size": 3882612,
+      "modified_utc": "2026-12-30T14:19:05.738452Z",
+      "sha256": "481cb30bf253be78b75b0031631b7e7942435d4fe4e164b5847e698f623e4747"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/PC-TUNING.md",
+      "size": 5221,
+      "modified_utc": "2026-12-30T19:26:16.071895Z",
+      "sha256": "4490d83186778203eaa2177a68da45d0fa60d0dce7a67bfa96ed15521795f6e2"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Play Snowstrike Online.url",
+      "size": 86,
+      "modified_utc": "2026-12-30T19:26:16.057893Z",
+      "sha256": "01e9f0250d227d5fd5c7f11569092e6bc285cc3c8bad0ce7bbaa8d6e79b3f9c7"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/README.md",
+      "size": 27152,
+      "modified_utc": "2026-12-30T19:26:16.070895Z",
+      "sha256": "c21bda597c82d2877f13df5d95d383c865b227d95b067c4aff6b316b0e371bf5"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike-Source.zip",
+      "size": 3853395,
+      "modified_utc": "2026-12-30T19:26:16.329467Z",
+      "sha256": "bea68757a3e0a7bca0c7f713ad4b542cb88572d7ee980e1023521ab919da19b4"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike-Windows.zip",
+      "size": 21139357,
+      "modified_utc": "2026-12-30T19:26:17.475662Z",
+      "sha256": "515a10071bc02e85bad2d3e254cc80097db54deaebcba0d6608596330721a9db"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike-iOS-Xcode.zip",
+      "size": 1822692,
+      "modified_utc": "2026-12-30T19:26:17.859767Z",
+      "sha256": "b6f2ddca036b845f56c5f2f660f599c9a91770b674392609cbc05e09377651bc"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike.apk",
+      "size": 1602083,
+      "modified_utc": "2026-12-30T19:26:16.082897Z",
+      "sha256": "f133a973284d24459530d10676f32aeb506f0d2efe85009dd27aa5ed965f689c"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike.config.js",
+      "size": 2252,
+      "modified_utc": "2026-12-30T19:26:16.073895Z",
+      "sha256": "94d914ffaa4b4bc910d66da9d77bc46ebfd2b4fdb12cef28027417f881f2f660"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike.html",
+      "size": 3901086,
+      "modified_utc": "2026-12-30T19:26:16.068894Z",
+      "sha256": "fa17dfa0207239e7c5f3e24c7d3e5227b9ecc634525ea86faa2f621504db3c8f"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/PC-TUNING.md",
+      "size": 5221,
+      "modified_utc": "2026-12-31T00:35:12.980824Z",
+      "sha256": "4490d83186778203eaa2177a68da45d0fa60d0dce7a67bfa96ed15521795f6e2"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Play Snowstrike Online.url",
+      "size": 86,
+      "modified_utc": "2026-12-31T00:35:12.974822Z",
+      "sha256": "01e9f0250d227d5fd5c7f11569092e6bc285cc3c8bad0ce7bbaa8d6e79b3f9c7"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/README.md",
+      "size": 29201,
+      "modified_utc": "2026-12-31T00:35:12.979823Z",
+      "sha256": "084fad59d0dd9d3445192dfd93a256961795538914d5917bf3598ad9625c4228"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-Source.zip",
+      "size": 3977063,
+      "modified_utc": "2026-12-31T01:18:37.196321Z",
+      "sha256": "4d58397970c234f28a35ba0bca8dd323d3e0c186093aed17c43f69588431dc06"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS.zip",
+      "size": 1697884,
+      "modified_utc": "2026-12-31T01:18:37.190319Z",
+      "sha256": "9e21f1c66853b0e655fb14c0f23f68983191b0e03c223f994a8145f9023a9d56"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/.dockerignore",
+      "size": 69,
+      "modified_utc": "2026-12-31T00:34:58.000000Z",
+      "sha256": "72d5be01b2ded3ae7f1aeec9f26044f521c66aa327c9c87ed0fe478f488b1da5"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/0000_matches.sql",
+      "size": 274,
+      "modified_utc": "2026-12-30T01:02:10.000000Z",
+      "sha256": "a99990d7a5241018ffd73a5f09891e7534b2c9f990348a3e3d63ee260475203f"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/0001_players.sql",
+      "size": 1483,
+      "modified_utc": "2026-12-30T20:13:06.000000Z",
+      "sha256": "2e99a8e6dfee77284d758d4824ce7489e8d45d529133f39633495906886f70cb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/0002_limits.sql",
+      "size": 201,
+      "modified_utc": "2026-12-31T00:30:06.000000Z",
+      "sha256": "05bed18aa9045fcb8f7987f443cbee268a21651538f1629e930c79d90b611d38"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Backup status.cmd",
+      "size": 561,
+      "modified_utc": "2026-12-31T01:18:37.186318Z",
+      "sha256": "b85a6843f0d62e9b6e9ab7b38cab5a6af676f1a138131df70ce8d5b25e1c1ffb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Dockerfile",
+      "size": 270,
+      "modified_utc": "2026-12-31T00:31:56.000000Z",
+      "sha256": "7f72f26c5aebb7314f08aff036d7f4d523c54e568f7ab19221cd66845cbadf79"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Install automatic backups.cmd",
+      "size": 239,
+      "modified_utc": "2026-12-31T01:18:37.187318Z",
+      "sha256": "2e7ae5590920dc65e56a3a40245cbdee96aa104d4c00d16c292840fd16cf6682"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Manage backups.ps1",
+      "size": 4144,
+      "modified_utc": "2026-12-31T01:18:37.184318Z",
+      "sha256": "7238b464d79923ad7d4e3022abd97208db16ad5dd57189613a3097a5c6d9404f"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Pause automatic backups.cmd",
+      "size": 237,
+      "modified_utc": "2026-12-31T01:18:37.188319Z",
+      "sha256": "35e0b0f157a51f123ebcf193e66612f722ed42680f6676f77dbbfec3fd34e988"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/README.md",
+      "size": 7972,
+      "modified_utc": "2026-12-31T01:18:37.183317Z",
+      "sha256": "8e0e57cf621a6571ad0a4eba9dffd089f1d2d0f13015fba1cd3c8f4dec73be48"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Refresh player database.cmd",
+      "size": 220,
+      "modified_utc": "2026-12-31T00:34:56.000000Z",
+      "sha256": "a426130b5d9eb361caa7151aa57968523664cf522b6c08d2db47b27e10dc26f6"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Register startup.ps1",
+      "size": 5216,
+      "modified_utc": "2026-12-31T01:18:37.179317Z",
+      "sha256": "e72119ff6827cae67e7ed6c53fc8fb400bd92160aa891e8b7b12582c1ad30e17"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Resume automatic backups.cmd",
+      "size": 238,
+      "modified_utc": "2026-12-31T01:18:37.189319Z",
+      "sha256": "dd2c195e775b32c3a5a7e4a484c9b984902015c88236cd7724c0bb6af2850057"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Verify startup.cmd",
+      "size": 195,
+      "modified_utc": "2026-12-31T01:18:37.181317Z",
+      "sha256": "96a6309737b78af225cdbddc1d27acf519faa0b4981d121d6305e9dacc7170cc"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/Verify startup.ps1",
+      "size": 4552,
+      "modified_utc": "2026-12-31T01:18:37.180317Z",
+      "sha256": "aa5fca50daa913ddd18cb0d5877de063508255ce4df9a5e5155cd0791da2627f"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/copy.mjs",
+      "size": 4496,
+      "modified_utc": "2026-12-31T01:18:37.182317Z",
+      "sha256": "001b8a738b74bef11548b94013a2852410942523039f009e82308f82f21616d5"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/index.js",
+      "size": 4268531,
+      "modified_utc": "2026-12-31T00:32:28.000000Z",
+      "sha256": "6a4d1da4064483fc951d3846be310497b02cef8cc8d8c1bb72e440c8be9965dd"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/maintenance.mjs",
+      "size": 6430,
+      "modified_utc": "2026-12-31T01:18:37.183317Z",
+      "sha256": "086ab54f2fc697f90741ad19ede65b652b4632625ab8b55801d28d94d9012c56"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/package.json",
+      "size": 143,
+      "modified_utc": "2026-12-31T00:34:56.000000Z",
+      "sha256": "8c075a310bacc3b206ac8fbb1ef8e6ee674b5cb9980bf6237fe971426922fd1c"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/serve.mjs",
+      "size": 2061,
+      "modified_utc": "2026-12-31T00:31:56.000000Z",
+      "sha256": "35cf78c806ae1bdeb01ac38bf73a733687115d10cbf60f0aa7b769b909cb8cef"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/sqlite.mjs",
+      "size": 1229,
+      "modified_utc": "2026-12-30T20:12:28.000000Z",
+      "sha256": "f3dd06718c4174c24967b0fd03a1d61aba7d40258e24f98cd2711163ec7c3887"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-VPS/status.mjs",
+      "size": 1874,
+      "modified_utc": "2026-12-31T01:18:37.185318Z",
+      "sha256": "8d4ed22dbea06161d4db41f852a8d6b487c5711e799ae2826b992371ab9fc694"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-Windows.zip",
+      "size": 21149783,
+      "modified_utc": "2026-12-31T00:35:14.739091Z",
+      "sha256": "c93fffd14efbfb7ee685bc67655a906a81aa24ea2598aa34eb990ea377ed264f"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-iOS-Xcode.zip",
+      "size": 1832399,
+      "modified_utc": "2026-12-31T00:35:15.102256Z",
+      "sha256": "2530922f6d0f517f59d0138d507ebb5b1e52a63c593cb807d900262ab4b4dda9"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike.apk",
+      "size": 1614371,
+      "modified_utc": "2026-12-31T00:35:13.233941Z",
+      "sha256": "3114335b663c26dc602f4c2750851fd3f29dd5994a380963d3684088ec0a256d"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike.config.js",
+      "size": 2252,
+      "modified_utc": "2026-12-31T00:35:13.228940Z",
+      "sha256": "94d914ffaa4b4bc910d66da9d77bc46ebfd2b4fdb12cef28027417f881f2f660"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike.html",
+      "size": 3924440,
+      "modified_utc": "2026-12-31T00:35:12.978823Z",
+      "sha256": "ec7f90b1822ab5fafcd2c7295935a7c71d5ef83c389c9a3b91f8bb489fd5c1fe"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/VPS-MIGRATION.md",
+      "size": 7972,
+      "modified_utc": "2026-12-31T01:18:37.203322Z",
+      "sha256": "8e0e57cf621a6571ad0a4eba9dffd089f1d2d0f13015fba1cd3c8f4dec73be48"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike-Source.zip",
+      "size": 1164949,
+      "modified_utc": "2026-12-29T12:29:06.002223Z",
+      "sha256": "56331339a3c4505f86f40cbe4c799bb3a06731da00b2c5bab7c9b4510d69e702"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike-Windows.zip",
+      "size": 20901969,
+      "modified_utc": "2026-12-29T12:29:32.356240Z",
+      "sha256": "07e74c8c92b1ea39d83d72f9f794c035851a6897be8717e17fd8dd3d78a3c224"
+    },
+    {
+      "root": "source",
+      "path": "Snowstrike.html",
+      "size": 3963908,
+      "modified_utc": "2026-12-31T11:40:23.780655Z",
+      "sha256": "04e3ce0f8bb0623964215baf3f60eb67a4f56770b76134cf6ca1bfd1c2b37346"
+    },
+    {
+      "root": "source",
+      "path": "SnowstrikeHost.cjs",
+      "size": 393092,
+      "modified_utc": "2026-12-31T11:40:23.812178Z",
+      "sha256": "5f1ddfc6a1250632e167246c4a5a32aac4dd22869865fbc3f6da2736ee0218f4"
+    },
+    {
+      "root": "source",
+      "path": "mobile/android/build/Snowstrike.apk",
+      "size": 1614371,
+      "modified_utc": "2026-12-31T00:33:35.132773Z",
+      "sha256": "3114335b663c26dc602f4c2750851fd3f29dd5994a380963d3684088ec0a256d"
+    }
+  ],
+  "releases": [
+    {
+      "root": "mirror",
+      "path": ".",
+      "version": "3.4.0",
+      "sha256": "fe066aef96d5513fecd063f6bb70d83abcae2eeaaa94d2c8db001ff5dd7f4813",
+      "files": 7,
+      "modified_utc": "2026-12-31T01:18:37.210324Z",
+      "commit": "30732cc35d35d842414cca2206a03d2f30d0ad7b",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    },
+    {
+      "root": "mirror",
+      "path": "v1-offline",
+      "version": "1.0.0",
+      "sha256": "3aac9065d0eaab4c74e4935293f92a1bc45a446eb3075eaa3b264b0cf46aa231",
+      "files": 5,
+      "modified_utc": "2026-12-28T23:06:27.817921Z",
+      "commit": null,
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "unverified"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online",
+      "version": "2.0.0",
+      "sha256": "0c3cf715aa05aadbed0db3a06196040c8e7e80477d0b87013bb1d18161b1d11d",
+      "files": 7,
+      "modified_utc": "2026-12-29T12:01:42.744539Z",
+      "commit": null,
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "unverified"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop",
+      "version": "2.1.0",
+      "sha256": "cbac9fce591bd72a8d89b1f2655034c0a955be3238011d6e8d88575676f6a558",
+      "files": 7,
+      "modified_utc": "2026-12-29T12:14:23.998616Z",
+      "commit": null,
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "unverified"
+    },
+    {
+      "root": "mirror",
+      "path": "v3.0-before-cloud-apps",
+      "version": "3.0.0",
+      "sha256": "ea2638ee56cbba62dbb2b2f5926e24b8ff49f3f1738d83deeb05c7665a638842",
+      "files": 6,
+      "modified_utc": "2026-12-30T01:10:43.592515Z",
+      "commit": "3f3b64a6231353493bcc2b843c86a24fd559dfa2",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    },
+    {
+      "root": "project",
+      "path": ".",
+      "version": "2.1.0",
+      "sha256": "a8d2dd9936470832e1ed3d256e5fad37aa3887c952b10983c836fc9ff15bfc9c",
+      "files": 2,
+      "modified_utc": "2026-12-29T12:29:32.356240Z",
+      "commit": null,
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "unverified"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1",
+      "version": "3.1.0",
+      "sha256": "907d86e5d1a747c3f13cf8f8a617df02c2e1bc08d345368c515acbf3e43100ea",
+      "files": 8,
+      "modified_utc": "2026-12-30T09:12:24.585118Z",
+      "commit": "130b448cade34f83bca4060f37a3097a00f91a8c",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1",
+      "version": "3.1.1",
+      "sha256": "3ec0451a0feba23a6d87b359c9f3809582c00d0e74c434834f0839280021d1f4",
+      "files": 10,
+      "modified_utc": "2026-12-30T10:33:56.061695Z",
+      "commit": "163160710d90b7133ce1f4e772b2454a2918e75f",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2",
+      "version": "3.2.0",
+      "sha256": "a3072fca58cf3ac67e72a89060487d738dde86da4a58d0c829a0cd54874a5e9a",
+      "files": 15,
+      "modified_utc": "2026-12-30T14:20:38.027254Z",
+      "commit": "001ff999439b46b432f5d369d6d2c995464d4d51",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3",
+      "version": "3.3.0",
+      "sha256": "7fbee8baca355528be96bfc2cf50f7880cb3048cbd34ff6bbb4a2ab37cab8746",
+      "files": 16,
+      "modified_utc": "2026-12-30T19:26:17.859767Z",
+      "commit": "6b62daa4cda1d0b9d23bcedd216df5bb6ca17cd9",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4",
+      "version": "3.4.0",
+      "sha256": "3951ae37060f46ecfd43c750f6b9c5a9cbbba4e16440b79e8195f11cae7cfd9f",
+      "files": 36,
+      "modified_utc": "2026-12-31T01:18:37.203322Z",
+      "commit": "30732cc35d35d842414cca2206a03d2f30d0ad7b",
+      "status": "SHA-256 and ZIP CRC verified",
+      "commit_scope": "archived worker/index.js byte match only"
+    }
+  ]
+}

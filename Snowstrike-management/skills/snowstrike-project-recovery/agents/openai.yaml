@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Project Recovery"
+  short_description: "Rehearse Snowstrike checkpoint recovery safely"
+  default_prompt: "Use $snowstrike-project-recovery. Test recovery of the requested Snowstrike development checkpoint."

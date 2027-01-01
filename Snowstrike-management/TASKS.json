@@ -1,0 +1,188 @@
+{
+  "tasks": [
+    {
+      "id": "SS-001",
+      "title": "Index historical decisions and source knowledge",
+      "owner": "01-context",
+      "status": "done",
+      "updated": "2026-12-31T16:53:08+00:00",
+      "history": [
+        {
+          "owner": "01-context",
+          "status": "active",
+          "title": "Index historical decisions and source knowledge",
+          "updated": "2026-12-31T16:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "SS-002",
+      "title": "Preserve inventories and map database and releases",
+      "owner": "02-infrastructure",
+      "status": "done",
+      "updated": "2026-12-31T16:53:09+00:00",
+      "history": [
+        {
+          "owner": "02-infrastructure",
+          "status": "active",
+          "title": "Preserve inventories and map database and releases",
+          "updated": "2026-12-31T16:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "SS-003",
+      "title": "Establish isolated regressions and validate skills",
+      "owner": "03-validation",
+      "status": "done",
+      "updated": "2026-12-31T16:54:21+00:00",
+      "history": [
+        {
+          "owner": "03-validation",
+          "status": "active",
+          "title": "Establish isolated regressions and validate skills",
+          "updated": "2026-12-31T16:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "SS-004",
+      "title": "Verify preservation, checkpoint and bootstrap",
+      "owner": "coordinator",
+      "status": "done",
+      "updated": "2026-12-31T16:58:26+00:00",
+      "history": [
+        {
+          "owner": "coordinator",
+          "status": "active",
+          "title": "Verify preservation, checkpoint and bootstrap",
+          "updated": "2026-12-31T16:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "SS-005",
+      "title": "Finish War Page preparation and verify cross-platform readiness",
+      "owner": "coordinator",
+      "status": "done",
+      "updated": "2027-01-01T14:06:53+00:00",
+      "history": [
+        {
+          "owner": "unassigned",
+          "status": "deferred",
+          "title": "Resume War Page verification after migration authorization",
+          "updated": "2026-12-31T16:46:00Z"
+        },
+        {
+          "owner": "coordinator",
+          "status": "active",
+          "title": "Finish War Page preparation and verify cross-platform readiness",
+          "updated": "2026-12-31T17:04:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "SS-006",
+      "history": [
+        {
+          "owner": "02-infrastructure",
+          "status": "active",
+          "title": "Review War Page server readiness and match state",
+          "updated": "2026-12-31T17:04:18+00:00"
+        }
+      ],
+      "title": "Review War Page server readiness and match state",
+      "updated": "2027-01-01T14:06:54+00:00",
+      "status": "done",
+      "owner": "02-infrastructure"
+    },
+    {
+      "id": "SS-007",
+      "history": [
+        {
+          "owner": "03-validation",
+          "status": "active",
+          "title": "Exercise online guest and account preparation",
+          "updated": "2026-12-31T17:04:18+00:00"
+        }
+      ],
+      "title": "Exercise online guest and account preparation",
+      "updated": "2027-01-01T14:06:54+00:00",
+      "status": "done",
+      "owner": "03-validation"
+    },
+    {
+      "id": "SS-008",
+      "history": [
+        {
+          "owner": "03-validation",
+          "status": "active",
+          "title": "Test touch and controller preparation and recovery",
+          "updated": "2026-12-31T17:04:18+00:00"
+        }
+      ],
+      "title": "Test touch and controller preparation and recovery",
+      "updated": "2027-01-01T14:06:56+00:00",
+      "status": "done",
+      "owner": "03-validation"
+    },
+    {
+      "id": "SS-009",
+      "history": [
+        {
+          "owner": "01-context",
+          "status": "active",
+          "title": "Review War Page equipment and solo flow",
+          "updated": "2026-12-31T17:04:18+00:00"
+        }
+      ],
+      "title": "Review War Page equipment and solo flow",
+      "updated": "2027-01-01T14:07:11+00:00",
+      "status": "done",
+      "owner": "01-context"
+    },
+    {
+      "id": "SS-010",
+      "history": [
+        {
+          "owner": "03-validation",
+          "status": "active",
+          "title": "Validate responsive War Page layouts and accessibility",
+          "updated": "2026-12-31T17:04:18+00:00"
+        }
+      ],
+      "title": "Validate responsive War Page layouts and accessibility",
+      "updated": "2027-01-01T14:07:12+00:00",
+      "status": "done",
+      "owner": "03-validation"
+    },
+    {
+      "id": "SS-011",
+      "history": [],
+      "title": "Review War Page public hosting, native builds and physical device checks for a future release",
+      "updated": "2027-01-01T14:07:27+00:00",
+      "status": "deferred",
+      "owner": "unassigned"
+    }
+  ],
+  "agents": [
+    {
+      "id": "01-context",
+      "name": "Context and knowledge engineer",
+      "role": "snowstrike_context",
+      "scope": "Knowledge, history, requirements, decisions and retrieval"
+    },
+    {
+      "id": "02-infrastructure",
+      "name": "Infrastructure and data engineer",
+      "role": "snowstrike_infrastructure",
+      "scope": "Inventories, release integrity, registration and connection registry"
+    },
+    {
+      "id": "03-validation",
+      "name": "Validation and automation engineer",
+      "role": "snowstrike_validation",
+      "scope": "Regression checks, skills, independent verification and reports"
+    }
+  ]
+}

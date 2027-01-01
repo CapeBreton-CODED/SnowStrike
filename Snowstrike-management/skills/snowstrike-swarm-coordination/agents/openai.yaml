@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Swarm Coordination"
+  short_description: "Coordinate Snowstrike assignments and handovers"
+  default_prompt: "Use $snowstrike-swarm-coordination. Assign the requested work to the Snowstrike engineering roles."

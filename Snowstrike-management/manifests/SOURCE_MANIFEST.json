@@ -1,0 +1,1441 @@
+{
+  "schema": 1,
+  "type": "SOURCE",
+  "created_utc": "2026-12-31T16:48:12.024654Z",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "root": "cloud",
+      "path": ".gitignore",
+      "size": 18,
+      "modified_utc": "1970-01-01T00:00:01.000000Z",
+      "sha256": "d0fc69648a6324ef66f032712b68ae1f0f24a2a954daa8308da38a45c6a6057b"
+    },
+    {
+      "root": "cloud",
+      "path": ".openai/hosting.json",
+      "size": 96,
+      "modified_utc": "2026-12-30T01:02:10.707067Z",
+      "sha256": "237c8efbcca3d538ed5e14a3d411755971579ef6c5eb9b8d90717c82d6b09a8b"
+    },
+    {
+      "root": "cloud",
+      "path": "README.md",
+      "size": 1228,
+      "modified_utc": "2026-12-30T01:04:42.921881Z",
+      "sha256": "e53a6764fc1e95d42e473c1089a28385fb2d4971852c38f6f65d5ed0f73e23a6"
+    },
+    {
+      "root": "cloud",
+      "path": "dist/.openai/hosting.json",
+      "size": 96,
+      "modified_utc": "2026-12-31T11:40:30.261482Z",
+      "sha256": "237c8efbcca3d538ed5e14a3d411755971579ef6c5eb9b8d90717c82d6b09a8b"
+    },
+    {
+      "root": "cloud",
+      "path": "dist/server/index.js",
+      "size": 4313034,
+      "modified_utc": "2026-12-31T11:40:30.228362Z",
+      "sha256": "1f4805952c58b07487d2858ad7058e0231c18cf85af337996f9f8c1ffcade1be"
+    },
+    {
+      "root": "cloud",
+      "path": "drizzle/0000_matches.sql",
+      "size": 274,
+      "modified_utc": "2026-12-30T01:02:10.827600Z",
+      "sha256": "a99990d7a5241018ffd73a5f09891e7534b2c9f990348a3e3d63ee260475203f"
+    },
+    {
+      "root": "cloud",
+      "path": "drizzle/0001_players.sql",
+      "size": 1483,
+      "modified_utc": "2026-12-30T20:13:07.998588Z",
+      "sha256": "2e99a8e6dfee77284d758d4824ce7489e8d45d529133f39633495906886f70cb"
+    },
+    {
+      "root": "cloud",
+      "path": "drizzle/0002_limits.sql",
+      "size": 201,
+      "modified_utc": "2026-12-31T00:30:06.426691Z",
+      "sha256": "05bed18aa9045fcb8f7987f443cbee268a21651538f1629e930c79d90b611d38"
+    },
+    {
+      "root": "cloud",
+      "path": "package.json",
+      "size": 185,
+      "modified_utc": "2026-12-30T01:04:42.928883Z",
+      "sha256": "241d8faa66afdb1685d1a6e2baa4b769a211a5bcebad245a7c0892e809d96bae"
+    },
+    {
+      "root": "cloud",
+      "path": "scripts/build.sh",
+      "size": 366,
+      "modified_utc": "1970-01-01T00:00:01.000000Z",
+      "sha256": "76bddebeb2accb38b37de0673778d7bf3119bc7da7ed5ae4c1d4c9884969848f"
+    },
+    {
+      "root": "cloud",
+      "path": "scripts/compile.mjs",
+      "size": 1327,
+      "modified_utc": "2026-12-30T09:09:10.512992Z",
+      "sha256": "1f8483c7a2f5f0c01ef4f12bf0d0b10c63ffa3661313c17c1b7c109fac06f2f1"
+    },
+    {
+      "root": "cloud",
+      "path": "scripts/preview.mjs",
+      "size": 793,
+      "modified_utc": "2026-12-31T00:30:27.877540Z",
+      "sha256": "fc377d094a3ac266cbd9a331780ceb4c07ba236b9f353665d6a9d809d2abcc44"
+    },
+    {
+      "root": "cloud",
+      "path": "scripts/sqlite.mjs",
+      "size": 1229,
+      "modified_utc": "2026-12-30T20:12:29.239493Z",
+      "sha256": "f3dd06718c4174c24967b0fd03a1d61aba7d40258e24f98cd2711163ec7c3887"
+    },
+    {
+      "root": "cloud",
+      "path": "scripts/validate-artifact.mjs",
+      "size": 953,
+      "modified_utc": "1970-01-01T00:00:01.000000Z",
+      "sha256": "39d9df53ac2461962466d5965c5f4d06f08024ceca40605952d8b753b88d41fd"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/accounts.js",
+      "size": 10805,
+      "modified_utc": "2026-12-31T11:33:44.735413Z",
+      "sha256": "8f14acd41029e4a8d283c991bfb584b3af2fb9ec4f4b7a640a6f308670ca253c"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/ai-defaults.js",
+      "size": 1862,
+      "modified_utc": "2026-12-30T14:11:17.472015Z",
+      "sha256": "197746781ee4bc3937e0491ceca1ecaeb75f564bde50e4a8a084b26bc298f737"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/app.js",
+      "size": 4400,
+      "modified_utc": "2026-12-31T00:30:06.980342Z",
+      "sha256": "0d6a4fd8102a39ade2127be45ea6dada68cdaeb201f6487edee0ec8e43c4a951"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/battle.js",
+      "size": 36290,
+      "modified_utc": "2026-12-31T11:33:03.601179Z",
+      "sha256": "81826dbbde60d114859a238aeb8b67a56c633d1ab3f1ee3c176bb9f06d1dc3a6"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/bots.js",
+      "size": 9368,
+      "modified_utc": "2026-12-30T14:11:36.129279Z",
+      "sha256": "b5b4be9c9b06ec9e1800429fa14c3e536640b0e2bc1c3429a23066c0ddba4129"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/config.js",
+      "size": 3049,
+      "modified_utc": "2026-12-31T11:32:41.641237Z",
+      "sha256": "8dbcbd3e09a0d7393a15d0dac59ec5715bc505f21007417448483d5cbf0b8fa9"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/engine.js",
+      "size": 20641,
+      "modified_utc": "2026-12-31T11:34:00.548005Z",
+      "sha256": "26f13ebee9e042700f5ee5b5850ef73180645c4af6229debea17c7209217c5b8"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/gear.js",
+      "size": 4363,
+      "modified_utc": "2026-12-30T19:18:10.079635Z",
+      "sha256": "421696a30e996f7e69fff14f6b8b3f33753674bd9fbb0e6bff38957f8ae5b93b"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/index.js",
+      "size": 4313034,
+      "modified_utc": "2026-12-31T11:40:29.734370Z",
+      "sha256": "1f4805952c58b07487d2858ad7058e0231c18cf85af337996f9f8c1ffcade1be"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/public-key.js",
+      "size": 149,
+      "modified_utc": "2026-12-31T00:30:07.542772Z",
+      "sha256": "51b9e407ab53ac546b819230ea74285df72c26d1d3c526e2a2c7910162281e71"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/rewards.js",
+      "size": 11586,
+      "modified_utc": "2026-12-30T19:19:00.736171Z",
+      "sha256": "3a6c46ae2cd1c5a981b384d0419e5e3b3452a98e54e86eb300d397b9e5013005"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/room.js",
+      "size": 10802,
+      "modified_utc": "2026-12-31T11:33:44.736414Z",
+      "sha256": "e98291e42a170852f12a1708f53a2b58dcc15e16072e0d5ec7eff642527cb15f"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/snapshot.js",
+      "size": 1677,
+      "modified_utc": "2026-12-31T00:30:27.411903Z",
+      "sha256": "744837c971a38cc03660c689c5f975bf3a0b5c35772258ca58134b367d80916c"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/transport.js",
+      "size": 10368,
+      "modified_utc": "2026-12-30T20:13:43.800628Z",
+      "sha256": "4a03dac3d821c689bf03e746509d86b867c3e6cd8bde3d56340bea22112a5224"
+    },
+    {
+      "root": "cloud",
+      "path": "worker/warItems.js",
+      "size": 1369,
+      "modified_utc": "2026-12-31T11:32:42.105661Z",
+      "sha256": "034afd5c10891a232845dcb003f079081a818ac65ec28bf0672fff1d3b5cd1af"
+    },
+    {
+      "root": "mirror",
+      "path": "Host Online.cmd",
+      "size": 142,
+      "modified_utc": "2026-12-29T12:01:41.499094Z",
+      "sha256": "776c74ab1e1ad22822653000818c7a48b0bea95190cbac8b8f4f7f2cec2b7bd1"
+    },
+    {
+      "root": "mirror",
+      "path": "PC-TUNING.md",
+      "size": 5221,
+      "modified_utc": "2026-12-31T00:37:52.281770Z",
+      "sha256": "4490d83186778203eaa2177a68da45d0fa60d0dce7a67bfa96ed15521795f6e2"
+    },
+    {
+      "root": "mirror",
+      "path": "Play Snowstrike Online.url",
+      "size": 86,
+      "modified_utc": "2026-12-30T01:06:53.590833Z",
+      "sha256": "01e9f0250d227d5fd5c7f11569092e6bc285cc3c8bad0ce7bbaa8d6e79b3f9c7"
+    },
+    {
+      "root": "mirror",
+      "path": "Play on WiFi.cmd",
+      "size": 745,
+      "modified_utc": "2026-12-29T20:05:50.622535Z",
+      "sha256": "98788ede52da49622ce205fd24e7cf5fa98c77b4ad00020407ad3f4a0c4def94"
+    },
+    {
+      "root": "mirror",
+      "path": "README.md",
+      "size": 29201,
+      "modified_utc": "2026-12-31T00:37:33.594136Z",
+      "sha256": "084fad59d0dd9d3445192dfd93a256961795538914d5917bf3598ad9625c4228"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike.config.js",
+      "size": 2252,
+      "modified_utc": "2026-12-31T00:37:52.276769Z",
+      "sha256": "94d914ffaa4b4bc910d66da9d77bc46ebfd2b4fdb12cef28027417f881f2f660"
+    },
+    {
+      "root": "mirror",
+      "path": "Stop Online.cmd",
+      "size": 101,
+      "modified_utc": "2026-12-29T12:01:41.501095Z",
+      "sha256": "2052bb3ce33fc50944965cda08ed8456ddafceed635c66dcbac0433e1438fefb"
+    },
+    {
+      "root": "mirror",
+      "path": "Stop WiFi.cmd",
+      "size": 102,
+      "modified_utc": "2026-12-29T20:05:50.624536Z",
+      "sha256": "b5fc0ed2877cd62bca9ad46e3a61629f3505e2d3341454bb1fa8b74542093e29"
+    },
+    {
+      "root": "mirror",
+      "path": "VPS-MIGRATION.md",
+      "size": 7972,
+      "modified_utc": "2026-12-31T01:18:37.217325Z",
+      "sha256": "8e0e57cf621a6571ad0a4eba9dffd089f1d2d0f13015fba1cd3c8f4dec73be48"
+    },
+    {
+      "root": "mirror",
+      "path": "host-tools/cloudflared-2026.12.2.exe",
+      "size": 56006800,
+      "modified_utc": "2026-12-28T23:20:24.824670Z",
+      "sha256": "6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264"
+    },
+    {
+      "root": "mirror",
+      "path": "host-tools/cloudflared-LICENSE.txt",
+      "size": 11357,
+      "modified_utc": "2026-12-28T23:20:26.154015Z",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "root": "project",
+      "path": "Host Online.cmd",
+      "size": 142,
+      "modified_utc": "2026-12-29T12:30:24.925390Z",
+      "sha256": "776c74ab1e1ad22822653000818c7a48b0bea95190cbac8b8f4f7f2cec2b7bd1"
+    },
+    {
+      "root": "project",
+      "path": "Initialize the SMS_Prep new Dev Chat.txt",
+      "size": 640,
+      "modified_utc": "2026-12-31T16:41:46.826042Z",
+      "sha256": "14c87bc32c5db5bd2ed4064f3d4f5d98d2d58e1d632969ba892e485fd961c4f9"
+    },
+    {
+      "root": "project",
+      "path": "README.md",
+      "size": 11473,
+      "modified_utc": "2026-12-29T12:32:34.303448Z",
+      "sha256": "5d6cefcb287cbaca78d7e3c3ab39bdabf09515b8ec7d3d6a66275da6c2816bbc"
+    },
+    {
+      "root": "source",
+      "path": "Host Online.cmd",
+      "size": 142,
+      "modified_utc": "2026-12-29T12:01:41.497093Z",
+      "sha256": "776c74ab1e1ad22822653000818c7a48b0bea95190cbac8b8f4f7f2cec2b7bd1"
+    },
+    {
+      "root": "source",
+      "path": "PC-TUNING.md",
+      "size": 5972,
+      "modified_utc": "2026-12-31T11:33:04.720881Z",
+      "sha256": "4750a76356515e356ebbaafa285c00fe66e56af8627d245493e4c6bffef5bc60"
+    },
+    {
+      "root": "source",
+      "path": "Play on WiFi.cmd",
+      "size": 745,
+      "modified_utc": "2026-12-29T20:05:48.400238Z",
+      "sha256": "98788ede52da49622ce205fd24e7cf5fa98c77b4ad00020407ad3f4a0c4def94"
+    },
+    {
+      "root": "source",
+      "path": "README.md",
+      "size": 32063,
+      "modified_utc": "2026-12-31T11:40:03.362396Z",
+      "sha256": "84d793bdc02ef7c5e814beeff0e3e706fba3a508b33f36f4ec3ea1cc6d01057c"
+    },
+    {
+      "root": "source",
+      "path": "Snowstrike.config.js",
+      "size": 2348,
+      "modified_utc": "2026-12-31T11:33:04.160736Z",
+      "sha256": "dce69df59478fea116c9563f85d46926dcaa16a2b9e48b93a49b495b1f4af1e0"
+    },
+    {
+      "root": "source",
+      "path": "Stop Online.cmd",
+      "size": 101,
+      "modified_utc": "2026-12-29T12:01:41.499094Z",
+      "sha256": "2052bb3ce33fc50944965cda08ed8456ddafceed635c66dcbac0433e1438fefb"
+    },
+    {
+      "root": "source",
+      "path": "Stop WiFi.cmd",
+      "size": 102,
+      "modified_utc": "2026-12-29T20:05:48.500763Z",
+      "sha256": "b5fc0ed2877cd62bca9ad46e3a61629f3505e2d3341454bb1fa8b74542093e29"
+    },
+    {
+      "root": "source",
+      "path": "account-service/.dockerignore",
+      "size": 69,
+      "modified_utc": "2026-12-31T00:34:58.405717Z",
+      "sha256": "72d5be01b2ded3ae7f1aeec9f26044f521c66aa327c9c87ed0fe478f488b1da5"
+    },
+    {
+      "root": "source",
+      "path": "account-service/0000_matches.sql",
+      "size": 274,
+      "modified_utc": "2026-12-30T01:02:10.827600Z",
+      "sha256": "a99990d7a5241018ffd73a5f09891e7534b2c9f990348a3e3d63ee260475203f"
+    },
+    {
+      "root": "source",
+      "path": "account-service/0001_players.sql",
+      "size": 1483,
+      "modified_utc": "2026-12-30T20:13:07.998588Z",
+      "sha256": "2e99a8e6dfee77284d758d4824ce7489e8d45d529133f39633495906886f70cb"
+    },
+    {
+      "root": "source",
+      "path": "account-service/0002_limits.sql",
+      "size": 201,
+      "modified_utc": "2026-12-31T00:30:06.426691Z",
+      "sha256": "05bed18aa9045fcb8f7987f443cbee268a21651538f1629e930c79d90b611d38"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Backup status.cmd",
+      "size": 561,
+      "modified_utc": "2026-12-31T01:00:29.132544Z",
+      "sha256": "b85a6843f0d62e9b6e9ab7b38cab5a6af676f1a138131df70ce8d5b25e1c1ffb"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Dockerfile",
+      "size": 270,
+      "modified_utc": "2026-12-31T00:31:57.646405Z",
+      "sha256": "7f72f26c5aebb7314f08aff036d7f4d523c54e568f7ab19221cd66845cbadf79"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Install automatic backups.cmd",
+      "size": 239,
+      "modified_utc": "2026-12-31T01:03:35.948925Z",
+      "sha256": "2e7ae5590920dc65e56a3a40245cbdee96aa104d4c00d16c292840fd16cf6682"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Manage backups.ps1",
+      "size": 4144,
+      "modified_utc": "2026-12-31T01:17:46.871069Z",
+      "sha256": "7238b464d79923ad7d4e3022abd97208db16ad5dd57189613a3097a5c6d9404f"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Pause automatic backups.cmd",
+      "size": 237,
+      "modified_utc": "2026-12-31T01:03:36.425854Z",
+      "sha256": "35e0b0f157a51f123ebcf193e66612f722ed42680f6676f77dbbfec3fd34e988"
+    },
+    {
+      "root": "source",
+      "path": "account-service/README.md",
+      "size": 8537,
+      "modified_utc": "2026-12-31T11:39:04.827580Z",
+      "sha256": "f1b397f83c0a588d5e3eaa495992084a6acd16342b964d6f73062f7e43cf24bb"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Refresh player database.cmd",
+      "size": 220,
+      "modified_utc": "2026-12-31T00:34:57.442359Z",
+      "sha256": "a426130b5d9eb361caa7151aa57968523664cf522b6c08d2db47b27e10dc26f6"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Register startup.ps1",
+      "size": 5216,
+      "modified_utc": "2026-12-31T01:17:18.684704Z",
+      "sha256": "e72119ff6827cae67e7ed6c53fc8fb400bd92160aa891e8b7b12582c1ad30e17"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Resume automatic backups.cmd",
+      "size": 238,
+      "modified_utc": "2026-12-31T01:03:36.888474Z",
+      "sha256": "dd2c195e775b32c3a5a7e4a484c9b984902015c88236cd7724c0bb6af2850057"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Verify startup.cmd",
+      "size": 195,
+      "modified_utc": "2026-12-31T01:17:46.409942Z",
+      "sha256": "96a6309737b78af225cdbddc1d27acf519faa0b4981d121d6305e9dacc7170cc"
+    },
+    {
+      "root": "source",
+      "path": "account-service/Verify startup.ps1",
+      "size": 4552,
+      "modified_utc": "2026-12-31T01:16:04.073929Z",
+      "sha256": "aa5fca50daa913ddd18cb0d5877de063508255ce4df9a5e5155cd0791da2627f"
+    },
+    {
+      "root": "source",
+      "path": "account-service/accounts.js",
+      "size": 10805,
+      "modified_utc": "2026-12-31T11:33:44.735413Z",
+      "sha256": "8f14acd41029e4a8d283c991bfb584b3af2fb9ec4f4b7a640a6f308670ca253c"
+    },
+    {
+      "root": "source",
+      "path": "account-service/ai-defaults.js",
+      "size": 1862,
+      "modified_utc": "2026-12-30T14:11:17.472015Z",
+      "sha256": "197746781ee4bc3937e0491ceca1ecaeb75f564bde50e4a8a084b26bc298f737"
+    },
+    {
+      "root": "source",
+      "path": "account-service/app.js",
+      "size": 4400,
+      "modified_utc": "2026-12-31T00:30:06.980342Z",
+      "sha256": "0d6a4fd8102a39ade2127be45ea6dada68cdaeb201f6487edee0ec8e43c4a951"
+    },
+    {
+      "root": "source",
+      "path": "account-service/battle.js",
+      "size": 36290,
+      "modified_utc": "2026-12-31T11:33:03.601179Z",
+      "sha256": "81826dbbde60d114859a238aeb8b67a56c633d1ab3f1ee3c176bb9f06d1dc3a6"
+    },
+    {
+      "root": "source",
+      "path": "account-service/bots.js",
+      "size": 9368,
+      "modified_utc": "2026-12-30T14:11:36.129279Z",
+      "sha256": "b5b4be9c9b06ec9e1800429fa14c3e536640b0e2bc1c3429a23066c0ddba4129"
+    },
+    {
+      "root": "source",
+      "path": "account-service/config.js",
+      "size": 3049,
+      "modified_utc": "2026-12-31T11:32:41.641237Z",
+      "sha256": "8dbcbd3e09a0d7393a15d0dac59ec5715bc505f21007417448483d5cbf0b8fa9"
+    },
+    {
+      "root": "source",
+      "path": "account-service/copy.mjs",
+      "size": 4496,
+      "modified_utc": "2026-12-31T01:16:38.737459Z",
+      "sha256": "001b8a738b74bef11548b94013a2852410942523039f009e82308f82f21616d5"
+    },
+    {
+      "root": "source",
+      "path": "account-service/engine.js",
+      "size": 20641,
+      "modified_utc": "2026-12-31T11:34:00.548005Z",
+      "sha256": "26f13ebee9e042700f5ee5b5850ef73180645c4af6229debea17c7209217c5b8"
+    },
+    {
+      "root": "source",
+      "path": "account-service/gear.js",
+      "size": 4363,
+      "modified_utc": "2026-12-30T19:18:10.079635Z",
+      "sha256": "421696a30e996f7e69fff14f6b8b3f33753674bd9fbb0e6bff38957f8ae5b93b"
+    },
+    {
+      "root": "source",
+      "path": "account-service/maintenance.mjs",
+      "size": 6430,
+      "modified_utc": "2026-12-31T01:16:25.302534Z",
+      "sha256": "086ab54f2fc697f90741ad19ede65b652b4632625ab8b55801d28d94d9012c56"
+    },
+    {
+      "root": "source",
+      "path": "account-service/package.json",
+      "size": 143,
+      "modified_utc": "2026-12-31T11:39:04.826580Z",
+      "sha256": "a0be633fab5ee02684fa7ab6156a50d976eb2befcf5ef148097fef8ad870ee8a"
+    },
+    {
+      "root": "source",
+      "path": "account-service/public-key.js",
+      "size": 149,
+      "modified_utc": "2026-12-31T00:30:07.542772Z",
+      "sha256": "51b9e407ab53ac546b819230ea74285df72c26d1d3c526e2a2c7910162281e71"
+    },
+    {
+      "root": "source",
+      "path": "account-service/rewards.js",
+      "size": 11586,
+      "modified_utc": "2026-12-30T19:19:00.736171Z",
+      "sha256": "3a6c46ae2cd1c5a981b384d0419e5e3b3452a98e54e86eb300d397b9e5013005"
+    },
+    {
+      "root": "source",
+      "path": "account-service/room.js",
+      "size": 10802,
+      "modified_utc": "2026-12-31T11:33:44.736414Z",
+      "sha256": "e98291e42a170852f12a1708f53a2b58dcc15e16072e0d5ec7eff642527cb15f"
+    },
+    {
+      "root": "source",
+      "path": "account-service/serve.mjs",
+      "size": 2063,
+      "modified_utc": "2026-12-31T11:39:04.827580Z",
+      "sha256": "3c08d4535a61621dcafc870e9be93a8da7309234f1f377995ba4a50373f474ff"
+    },
+    {
+      "root": "source",
+      "path": "account-service/snapshot.js",
+      "size": 1677,
+      "modified_utc": "2026-12-31T00:30:27.411903Z",
+      "sha256": "744837c971a38cc03660c689c5f975bf3a0b5c35772258ca58134b367d80916c"
+    },
+    {
+      "root": "source",
+      "path": "account-service/sqlite.mjs",
+      "size": 1229,
+      "modified_utc": "2026-12-30T20:12:29.239493Z",
+      "sha256": "f3dd06718c4174c24967b0fd03a1d61aba7d40258e24f98cd2711163ec7c3887"
+    },
+    {
+      "root": "source",
+      "path": "account-service/status.mjs",
+      "size": 1874,
+      "modified_utc": "2026-12-31T01:16:25.861688Z",
+      "sha256": "8d4ed22dbea06161d4db41f852a8d6b487c5711e799ae2826b992371ab9fc694"
+    },
+    {
+      "root": "source",
+      "path": "account-service/warItems.js",
+      "size": 1369,
+      "modified_utc": "2026-12-31T11:32:42.105661Z",
+      "sha256": "034afd5c10891a232845dcb003f079081a818ac65ec28bf0672fff1d3b5cd1af"
+    },
+    {
+      "root": "source",
+      "path": "build.mjs",
+      "size": 1911,
+      "modified_utc": "2026-12-30T14:10:27.527281Z",
+      "sha256": "7b56ea5e630a7173ebc57e4eb347748e14a44231425216483183a839958295e1"
+    },
+    {
+      "root": "source",
+      "path": "host-tools/cloudflared-2026.12.2.exe",
+      "size": 56006800,
+      "modified_utc": "2026-12-28T23:20:24.824670Z",
+      "sha256": "6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264"
+    },
+    {
+      "root": "source",
+      "path": "host-tools/cloudflared-LICENSE.txt",
+      "size": 11357,
+      "modified_utc": "2026-12-28T23:20:26.154015Z",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "root": "source",
+      "path": "mobile/android/AndroidManifest.xml",
+      "size": 1627,
+      "modified_utc": "2026-12-31T11:39:04.825579Z",
+      "sha256": "eeac15e24cf147a354119d323aa54577e5dca7dd31906ac687ac0b061ac23dc7"
+    },
+    {
+      "root": "source",
+      "path": "mobile/android/build.ps1",
+      "size": 7097,
+      "modified_utc": "2026-12-29T12:41:43.848780Z",
+      "sha256": "3381f640d63389a9b374eef5682a16672d10ba2b7f3e101f4bcc3fd7d9e93b1c"
+    },
+    {
+      "root": "source",
+      "path": "mobile/android/res/values/styles.xml",
+      "size": 473,
+      "modified_utc": "2026-12-29T12:40:48.254247Z",
+      "sha256": "f26dd46c5ba74dd9c9e0ad78559c5d995ec7ee9c04f83a3e077c111a084fbccb"
+    },
+    {
+      "root": "source",
+      "path": "mobile/android/src/GameActivity.java",
+      "size": 19577,
+      "modified_utc": "2026-12-30T20:13:45.481895Z",
+      "sha256": "872c55eac35a9cccd7cdac9737aa3262fcf6d32acc114ac6e867f37c0684c182"
+    },
+    {
+      "root": "source",
+      "path": "mobile/icons/render.mjs",
+      "size": 2797,
+      "modified_utc": "2026-12-29T12:40:34.096979Z",
+      "sha256": "3197205b6b9e694913391fd9d14f7dc3eeaf8ffa7968f8491f06be6af5334c1b"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/README.md",
+      "size": 5825,
+      "modified_utc": "2026-12-31T11:39:04.826580Z",
+      "sha256": "0d18c3f2c69a2a725202822150363b98aab6514b44196f7f9c17a22a43fab25e"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike.xcodeproj/project.pbxproj",
+      "size": 9736,
+      "modified_utc": "2026-12-31T11:39:04.825579Z",
+      "sha256": "f0156e36d77511c566cc817f87c54698e111ebf9c19fe4f46ee597e6ec774590"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike.xcodeproj/xcshareddata/xcschemes/Snowstrike.xcscheme",
+      "size": 2174,
+      "modified_utc": "2026-12-29T12:42:18.097408Z",
+      "sha256": "2048f4fada8670f3304bf59ad7d70bd19474ce37098d9aa1cff4f751a1f66efe"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "size": 194,
+      "modified_utc": "2026-12-29T12:40:55.657935Z",
+      "sha256": "dc50b9c8d0ca6ebbf33a0bd944e12a2b89ed3c12b9115273fcc8291975e5443d"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike/Assets.xcassets/Contents.json",
+      "size": 51,
+      "modified_utc": "2026-12-29T12:40:55.649933Z",
+      "sha256": "0753cfc37a4c3689e818189d289130fa34cd96e2fb620067355c1ef3bc6f2d1e"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike/Assets.xcassets/Launch.colorset/Contents.json",
+      "size": 260,
+      "modified_utc": "2026-12-29T12:40:55.671937Z",
+      "sha256": "9ad96f16db03975aba59590366333fdff8c99b345ff813799feae7c32a391cf6"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike/Info.plist",
+      "size": 2152,
+      "modified_utc": "2026-12-29T19:53:40.984767Z",
+      "sha256": "26f3a606f382a609daa9f946dc2c842d779cbc12947d826ea8d47bf5fe0ddc53"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike/Snowstrike.swift",
+      "size": 13773,
+      "modified_utc": "2026-12-30T20:13:46.034816Z",
+      "sha256": "f8bdefec7f6a256b3a50f15fa22d4a137038d05a0152e25a1c3ee0785fd5f3c2"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/build.sh",
+      "size": 1875,
+      "modified_utc": "2026-12-30T14:13:59.810340Z",
+      "sha256": "b9d359a7a39f3cedbd95c741f92ef92b351bf1c0a6516b1909c31282b50843db"
+    },
+    {
+      "root": "source",
+      "path": "mobile/pwa.mjs",
+      "size": 2024,
+      "modified_utc": "2026-12-30T14:13:59.812340Z",
+      "sha256": "757b5e0a530417be38cef255ea9841f4dd3bceaa36c937f845c01e74247b4d21"
+    },
+    {
+      "root": "source",
+      "path": "package-lock.json",
+      "size": 29023,
+      "modified_utc": "2026-12-31T11:39:04.824580Z",
+      "sha256": "e80b0b857c44a948fc5a9548cb6ba06ff2da4b33fd64131471fe3c94261f8da6"
+    },
+    {
+      "root": "source",
+      "path": "package.json",
+      "size": 686,
+      "modified_utc": "2026-12-31T11:39:04.824580Z",
+      "sha256": "c89ffaa5bf992e962bbca88d9abf53f76d2ecba59a54a91e1b481d3a18cb0aca"
+    },
+    {
+      "root": "source",
+      "path": "pc-config.mjs",
+      "size": 1890,
+      "modified_utc": "2026-12-30T14:12:30.287359Z",
+      "sha256": "28a526e35e81a19bbc364f72db6e3a807e4b6ae5768c8d1cbb5565cb661227d2"
+    },
+    {
+      "root": "source",
+      "path": "public-link.mjs",
+      "size": 3175,
+      "modified_utc": "2026-12-30T00:50:42.284852Z",
+      "sha256": "d2517708b3a7b16bbdaa777a3d249967a270f0c8662e3e97d46562bd22be085e"
+    },
+    {
+      "root": "source",
+      "path": "server.mjs",
+      "size": 20936,
+      "modified_utc": "2026-12-31T11:34:00.548005Z",
+      "sha256": "a993a0c731c990954c95711f4b4ff723bbbdb3d8a718fdcafd0a28169cd2e7eb"
+    },
+    {
+      "root": "source",
+      "path": "src/account.css",
+      "size": 7400,
+      "modified_utc": "2026-12-30T20:14:48.545256Z",
+      "sha256": "2588a0301906f9b0bd50615b1c5d099ea6169102de3fd0fc319a4a7536f2c85b"
+    },
+    {
+      "root": "source",
+      "path": "src/account.js",
+      "size": 12511,
+      "modified_utc": "2026-12-31T11:34:11.528914Z",
+      "sha256": "4f9995618db1a28891d7d10c2850e4a0854e3ff105497ff87c2aaad1d19ddd2b"
+    },
+    {
+      "root": "source",
+      "path": "src/ai-defaults.js",
+      "size": 1862,
+      "modified_utc": "2026-12-30T14:11:17.472015Z",
+      "sha256": "197746781ee4bc3937e0491ceca1ecaeb75f564bde50e4a8a084b26bc298f737"
+    },
+    {
+      "root": "source",
+      "path": "src/alpine.js",
+      "size": 19217,
+      "modified_utc": "2026-12-28T23:05:29.272302Z",
+      "sha256": "23f29fdf83e50772840e78dc24164790571255962b1b479eaebe9b4579036eed"
+    },
+    {
+      "root": "source",
+      "path": "src/art.js",
+      "size": 5332,
+      "modified_utc": "2026-12-28T23:24:48.970394Z",
+      "sha256": "81b51b7a1238717e34423c559c8612b28f81828f437cb5f8a157bea817e6f497"
+    },
+    {
+      "root": "source",
+      "path": "src/battle.js",
+      "size": 36290,
+      "modified_utc": "2026-12-31T11:33:03.601179Z",
+      "sha256": "81826dbbde60d114859a238aeb8b67a56c633d1ab3f1ee3c176bb9f06d1dc3a6"
+    },
+    {
+      "root": "source",
+      "path": "src/bots.js",
+      "size": 9368,
+      "modified_utc": "2026-12-30T14:11:36.129279Z",
+      "sha256": "b5b4be9c9b06ec9e1800429fa14c3e536640b0e2bc1c3429a23066c0ddba4129"
+    },
+    {
+      "root": "source",
+      "path": "src/cloud.js",
+      "size": 10368,
+      "modified_utc": "2026-12-30T20:13:43.800628Z",
+      "sha256": "4a03dac3d821c689bf03e746509d86b867c3e6cd8bde3d56340bea22112a5224"
+    },
+    {
+      "root": "source",
+      "path": "src/config.js",
+      "size": 3049,
+      "modified_utc": "2026-12-31T11:32:41.641237Z",
+      "sha256": "8dbcbd3e09a0d7393a15d0dac59ec5715bc505f21007417448483d5cbf0b8fa9"
+    },
+    {
+      "root": "source",
+      "path": "src/controller.css",
+      "size": 2647,
+      "modified_utc": "2026-12-29T19:57:13.083174Z",
+      "sha256": "e2c03c171d4460c764de9ca23c4e2139816174f1c324ce231a73d75fe458f614"
+    },
+    {
+      "root": "source",
+      "path": "src/cup.css",
+      "size": 2875,
+      "modified_utc": "2026-12-30T14:14:24.125344Z",
+      "sha256": "b7f0cddccc18b878b0b5302cf0cbc680fdc34f73439fdc4b51aa30b2f1afc240"
+    },
+    {
+      "root": "source",
+      "path": "src/cup.js",
+      "size": 3042,
+      "modified_utc": "2026-12-30T14:10:20.146382Z",
+      "sha256": "ff0a5eb199bf830de33e6bc829da6c92ecf6d2baa18f0eeace406934ddfab243"
+    },
+    {
+      "root": "source",
+      "path": "src/gamepad.js",
+      "size": 4197,
+      "modified_utc": "2026-12-29T19:54:11.747265Z",
+      "sha256": "a9d657a5dd7ae3ad2f9091bb8337bc440f9f159c7fc211626e9b4b4c4a8d88b5"
+    },
+    {
+      "root": "source",
+      "path": "src/gear.js",
+      "size": 4363,
+      "modified_utc": "2026-12-30T19:18:10.079635Z",
+      "sha256": "421696a30e996f7e69fff14f6b8b3f33753674bd9fbb0e6bff38957f8ae5b93b"
+    },
+    {
+      "root": "source",
+      "path": "src/heroes.js",
+      "size": 22152,
+      "modified_utc": "2026-12-24T17:51:17.363385Z",
+      "sha256": "6a3c9e7dfdff833e8eb79322624dad7e103a63be7ade52926b9f1430706f87c7"
+    },
+    {
+      "root": "source",
+      "path": "src/index.html",
+      "size": 3865,
+      "modified_utc": "2026-12-30T19:18:54.801634Z",
+      "sha256": "0ca4b8f5a47b052c80b31637b9e345a64a1491140440dd39c28f1778a73a767e"
+    },
+    {
+      "root": "source",
+      "path": "src/lobby.js",
+      "size": 11752,
+      "modified_utc": "2026-12-31T11:34:12.166542Z",
+      "sha256": "e363e5002c1e0cc9acefb0c7bc3c4e2ea81330f63dbbbc56225ddc8f3b2c4f2a"
+    },
+    {
+      "root": "source",
+      "path": "src/locker.css",
+      "size": 6105,
+      "modified_utc": "2026-12-30T19:22:01.027327Z",
+      "sha256": "5cf538c8dd18a41376c4f3eb4f5cf514bf40643b4ec4c2a852127a1acd333433"
+    },
+    {
+      "root": "source",
+      "path": "src/locker.js",
+      "size": 5335,
+      "modified_utc": "2026-12-30T19:22:01.636800Z",
+      "sha256": "c5d4018e24576a7ffc5729d8e28483c05f74e569996461bf82f22086a5ac040f"
+    },
+    {
+      "root": "source",
+      "path": "src/look.css",
+      "size": 15684,
+      "modified_utc": "2026-12-29T11:58:29.352302Z",
+      "sha256": "f97bbc85c239158e49264c117385a3218c2f9f6b6d5e715fcdaaf3755dc4a86a"
+    },
+    {
+      "root": "source",
+      "path": "src/main.js",
+      "size": 45723,
+      "modified_utc": "2026-12-31T11:38:31.760834Z",
+      "sha256": "0cfada117c7da6eb5236a75c7373c3025646f6d4e67fc2f09737c2c0614cb00f"
+    },
+    {
+      "root": "source",
+      "path": "src/mobile.css",
+      "size": 3396,
+      "modified_utc": "2026-12-29T19:50:22.862645Z",
+      "sha256": "481cf8688bba11ee5f3eaca784764418672893b3d7234403adb748fe94aa3322"
+    },
+    {
+      "root": "source",
+      "path": "src/mobile.js",
+      "size": 792,
+      "modified_utc": "2026-12-29T19:50:21.745340Z",
+      "sha256": "5943233e4df46c84070edc923962b90a5848cb50dcdde015e2180faeac0ac716"
+    },
+    {
+      "root": "source",
+      "path": "src/network.js",
+      "size": 9888,
+      "modified_utc": "2026-12-30T16:16:24.118826Z",
+      "sha256": "92c4439d975116eba5dadc75178476d6c53e089206718ae95ddcb949d8c0e778"
+    },
+    {
+      "root": "source",
+      "path": "src/online.css",
+      "size": 8826,
+      "modified_utc": "2026-12-30T09:08:47.637642Z",
+      "sha256": "c5b5917efb18ac782b836ab8dfc16c7179642dca2392561a7877b94fc3586406"
+    },
+    {
+      "root": "source",
+      "path": "src/pad.css",
+      "size": 10312,
+      "modified_utc": "2026-12-30T14:17:28.920177Z",
+      "sha256": "cb7ebc8d5c40e7e2a37a4ab8e03a8dbd92da8b02fb1d561ce98b138c9b55dc37"
+    },
+    {
+      "root": "source",
+      "path": "src/pad.js",
+      "size": 2566,
+      "modified_utc": "2026-12-30T14:13:58.487895Z",
+      "sha256": "75b35601f5944ccfcf19484664be71a2dfbe29b1bb40825982482d191f8b0146"
+    },
+    {
+      "root": "source",
+      "path": "src/padmenu.js",
+      "size": 6927,
+      "modified_utc": "2026-12-31T11:38:32.866352Z",
+      "sha256": "68a4f9f18ddd0a10587d48a63bcca4fbc81accee40c709a53f394b33431c5cb9"
+    },
+    {
+      "root": "source",
+      "path": "src/rejoin.js",
+      "size": 6228,
+      "modified_utc": "2026-12-29T12:11:08.525214Z",
+      "sha256": "f02cfcb9b76a0ac9054135a7b4ad4b2f8d021aa7f15a4bc37de880e91a8dae31"
+    },
+    {
+      "root": "source",
+      "path": "src/rewards.js",
+      "size": 11586,
+      "modified_utc": "2026-12-30T19:19:00.736171Z",
+      "sha256": "3a6c46ae2cd1c5a981b384d0419e5e3b3452a98e54e86eb300d397b9e5013005"
+    },
+    {
+      "root": "source",
+      "path": "src/style.css",
+      "size": 240,
+      "modified_utc": "2026-12-31T11:34:13.880266Z",
+      "sha256": "f1e6025bc7927a4d0c92e96aec1619e23eef2449060697845bcc1705fb9b622d"
+    },
+    {
+      "root": "source",
+      "path": "src/sync.js",
+      "size": 4889,
+      "modified_utc": "2026-12-31T00:31:13.644852Z",
+      "sha256": "41760adf1be5642757d9e8f329ff0c32f3bc5cf566fa2074d0f370fc0932204a"
+    },
+    {
+      "root": "source",
+      "path": "src/tactics.js",
+      "size": 2213,
+      "modified_utc": "2026-12-30T14:12:06.482169Z",
+      "sha256": "31adabeb709c3e018f3f86e0d8ea8debaa9d64bcea31a4711d593455433cb515"
+    },
+    {
+      "root": "source",
+      "path": "src/touch.js",
+      "size": 5148,
+      "modified_utc": "2026-12-29T19:57:13.662281Z",
+      "sha256": "a71c07a86f2650183e922ff9642d1fea1aad831c0b960f79304edcdf12644183"
+    },
+    {
+      "root": "source",
+      "path": "src/warGear.css",
+      "size": 7561,
+      "modified_utc": "2026-12-31T11:37:11.739549Z",
+      "sha256": "27937031c90550b84f0cc396e79d065938320857b5ac6f8d60d0a663ea593ace"
+    },
+    {
+      "root": "source",
+      "path": "src/warGear.js",
+      "size": 10352,
+      "modified_utc": "2026-12-31T11:37:11.738548Z",
+      "sha256": "84420f36c7f4c07ae956f8b75e0332e6d15169adbfa4824b7e9fbb2f406a552f"
+    },
+    {
+      "root": "source",
+      "path": "src/warItems.js",
+      "size": 1369,
+      "modified_utc": "2026-12-31T11:32:42.105661Z",
+      "sha256": "034afd5c10891a232845dcb003f079081a818ac65ec28bf0672fff1d3b5cd1af"
+    },
+    {
+      "root": "source",
+      "path": "src/warPage.css",
+      "size": 13179,
+      "modified_utc": "2026-12-31T11:40:22.154077Z",
+      "sha256": "350d4a111e0b047fd7ffa74729238685f4ec9d1ca6b951e7a7eaf698fe9551a8"
+    },
+    {
+      "root": "source",
+      "path": "src/warPage.js",
+      "size": 11566,
+      "modified_utc": "2026-12-31T11:38:32.319048Z",
+      "sha256": "8abd6eff08112f1ebf4d2574a0048cb4bea0524d4e83fa687a2661e0f1273eff"
+    },
+    {
+      "root": "source",
+      "path": "src/world.js",
+      "size": 24184,
+      "modified_utc": "2026-12-31T11:34:12.728934Z",
+      "sha256": "ed197c6be1afd8db4b8e2392587e10045c8ea9d774bb0f62814b9b96e9575a94"
+    },
+    {
+      "root": "source",
+      "path": "start.mjs",
+      "size": 7197,
+      "modified_utc": "2026-12-30T14:10:27.528282Z",
+      "sha256": "a0aae52daffda6f8f05f6557587a8bbe63f0b6e52bc5adb849d321a96a6b8b4f"
+    },
+    {
+      "root": "source",
+      "path": "tests/accountFlow.mjs",
+      "size": 7159,
+      "modified_utc": "2026-12-31T00:33:46.343772Z",
+      "sha256": "ba55adf45c7a92fc90f8fd57422d4f7f151ee10c495f8487d2c1a91009068ee9"
+    },
+    {
+      "root": "source",
+      "path": "tests/accounts.test.js",
+      "size": 10045,
+      "modified_utc": "2026-12-30T20:15:28.272137Z",
+      "sha256": "1d1c2bae48f2a9f2e4240804927ec8bd35de5ba7252592243d45efc35086b4e6"
+    },
+    {
+      "root": "source",
+      "path": "tests/accuracy.test.js",
+      "size": 5545,
+      "modified_utc": "2026-12-30T19:17:43.855483Z",
+      "sha256": "7c89c3a9d40e8ca9935892abf9246c07b608742ebab572252a193fd3830cf485"
+    },
+    {
+      "root": "source",
+      "path": "tests/autoCopy.test.js",
+      "size": 8502,
+      "modified_utc": "2026-12-31T01:03:11.262249Z",
+      "sha256": "f2c7c45ee3d862793f40fec0cf05074b714daf57287e22794e54abc026da5251"
+    },
+    {
+      "root": "source",
+      "path": "tests/battle.test.js",
+      "size": 13585,
+      "modified_utc": "2026-12-30T14:11:03.989805Z",
+      "sha256": "3aebe04d6a9432638f70d6a7d814e41c8b5588c24e3935326b27c991300d93c2"
+    },
+    {
+      "root": "source",
+      "path": "tests/bots.test.js",
+      "size": 4979,
+      "modified_utc": "2026-12-29T12:09:01.195756Z",
+      "sha256": "bdaf54353e027eb7cea0fb28c806b6d287e34e0ca83a3889dd0820b2edd4a73b"
+    },
+    {
+      "root": "source",
+      "path": "tests/cloudLatency.mjs",
+      "size": 5530,
+      "modified_utc": "2026-12-30T01:18:11.180844Z",
+      "sha256": "8d1f063d0b62dc65d87821343b951638893d41ae1522253f3ee97f61d3573edb"
+    },
+    {
+      "root": "source",
+      "path": "tests/coop.mjs",
+      "size": 7230,
+      "modified_utc": "2026-12-31T11:35:48.544319Z",
+      "sha256": "04fe401651b6b3c8312c96d4b7f75a45dc718e57ba6c6676e801ba20fef174de"
+    },
+    {
+      "root": "source",
+      "path": "tests/cup.test.js",
+      "size": 4825,
+      "modified_utc": "2026-12-30T14:12:32.133904Z",
+      "sha256": "e85977323bb5f1a1bb0927c557d88541cbdb51e3a6d45af972f96420089e95aa"
+    },
+    {
+      "root": "source",
+      "path": "tests/defense.mjs",
+      "size": 2466,
+      "modified_utc": "2026-12-31T11:35:48.470872Z",
+      "sha256": "5495ea9b87af6f9a57f128afe5ae3b60b18d0f2b95d2439d990f6b0a9b82a32f"
+    },
+    {
+      "root": "source",
+      "path": "tests/duel.mjs",
+      "size": 4304,
+      "modified_utc": "2026-12-31T11:35:48.538809Z",
+      "sha256": "faddcf2da8a7dcb14a91802ed5b91582c7af5d786be96c8c77496bb2cda52824"
+    },
+    {
+      "root": "source",
+      "path": "tests/equipment.mjs",
+      "size": 5553,
+      "modified_utc": "2026-12-31T11:35:48.538809Z",
+      "sha256": "da0f2028316d0e3dca31e6c1ce9a944659ca98c170b0ae077221cc8fa381730e"
+    },
+    {
+      "root": "source",
+      "path": "tests/gamepad.mjs",
+      "size": 7778,
+      "modified_utc": "2026-12-31T11:35:48.540809Z",
+      "sha256": "d390a18fafb222e64a3deaba33c589a9f41931b574d2a8e47c2c332847eaf02e"
+    },
+    {
+      "root": "source",
+      "path": "tests/glacierCup.mjs",
+      "size": 5891,
+      "modified_utc": "2026-12-31T11:35:48.539809Z",
+      "sha256": "b54863addaf5687fc172330c475f681a17ec3c55db6e3c156f26b1fd2db956c9"
+    },
+    {
+      "root": "source",
+      "path": "tests/layers.mjs",
+      "size": 2429,
+      "modified_utc": "2026-12-31T11:35:48.540809Z",
+      "sha256": "4df3db499e907fbdf688ffc2aceda7db5e678418068a35a1c375db0199666ff8"
+    },
+    {
+      "root": "source",
+      "path": "tests/layout.mjs",
+      "size": 1331,
+      "modified_utc": "2026-12-31T11:35:48.541809Z",
+      "sha256": "5a84962a2692d40251ee4d74d7154f64520b04281aa22f96a75572a73ab05fcb"
+    },
+    {
+      "root": "source",
+      "path": "tests/ledger.test.js",
+      "size": 6069,
+      "modified_utc": "2026-12-30T20:14:42.249019Z",
+      "sha256": "b6f1bb8a4f719c523e1105423ee7270699272ab57c81dfa9c239ceefb80a9896"
+    },
+    {
+      "root": "source",
+      "path": "tests/live.mjs",
+      "size": 4597,
+      "modified_utc": "2026-12-31T11:35:48.545320Z",
+      "sha256": "78552a29fdd15957037b4fc6562564524b969832dec1c6dd652aa25585254e8d"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveCloud.mjs",
+      "size": 9771,
+      "modified_utc": "2026-12-30T19:22:26.677214Z",
+      "sha256": "9b6960e8f03ad897664e27e951ed816d3e48a0adfba40988e652de4eac4fe62e"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveCoop.mjs",
+      "size": 4160,
+      "modified_utc": "2026-12-31T11:35:48.545320Z",
+      "sha256": "da048d22b4d20287c8a32fce1070bee536e04a57f486753a524fa5021942b923"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveCrossplay.mjs",
+      "size": 4016,
+      "modified_utc": "2026-12-31T11:35:48.547498Z",
+      "sha256": "f74d5d6da0c7863ede6282649cf2bfb188177c83ceac255ffa8f7ed2918bdf2a"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveHost.mjs",
+      "size": 1474,
+      "modified_utc": "2026-12-30T00:59:16.639540Z",
+      "sha256": "b069c3824b917eb125b750150aeb6260059e3e0d3982da8d489aaab601a914ae"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveNativeCrossplay.mjs",
+      "size": 10331,
+      "modified_utc": "2026-12-31T11:35:48.547498Z",
+      "sha256": "021c89aded482e5c8cebb75f20314f4dcf8bfa99aa5102583d3d4e0cd192772e"
+    },
+    {
+      "root": "source",
+      "path": "tests/livePhone.mjs",
+      "size": 3756,
+      "modified_utc": "2026-12-31T11:35:48.546320Z",
+      "sha256": "69dbca4eac26065c1634b1453bf063fd72c4a44e0803d4fb58aa9f5aa416e749"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveResult.mjs",
+      "size": 4812,
+      "modified_utc": "2026-12-31T00:34:55.509071Z",
+      "sha256": "3a38e882192c0271f0e4ae7b443529896d3c4872465b8ade30e77397764995b6"
+    },
+    {
+      "root": "source",
+      "path": "tests/liveTeams.mjs",
+      "size": 2325,
+      "modified_utc": "2026-12-30T00:59:16.643541Z",
+      "sha256": "5697a48e9cfa23623680bd16bd5554a95d812072aef7409311e84cd372b289c5"
+    },
+    {
+      "root": "source",
+      "path": "tests/mobile.mjs",
+      "size": 6724,
+      "modified_utc": "2026-12-31T11:35:48.541809Z",
+      "sha256": "50bfcb6fefc1ea20ee74f5426a770e88f1ae2c8c8ad154980ca4b3e8ce0c7af6"
+    },
+    {
+      "root": "source",
+      "path": "tests/network.test.js",
+      "size": 14171,
+      "modified_utc": "2026-12-30T14:17:09.453047Z",
+      "sha256": "edc64f2b6ce3fa44b30f39ed5c51f52de449be3e3a7875806906e1ccde90a62f"
+    },
+    {
+      "root": "source",
+      "path": "tests/online.mjs",
+      "size": 7620,
+      "modified_utc": "2026-12-31T11:35:48.544319Z",
+      "sha256": "375b65978fdc15156b38f22bf82fddd5079f70655581d24abc0562c50294698e"
+    },
+    {
+      "root": "source",
+      "path": "tests/pc-config.test.js",
+      "size": 2008,
+      "modified_utc": "2026-12-30T14:12:30.288862Z",
+      "sha256": "0930fd4efb2f537842544fc56ec74adf9e13aa9dac86fdfe495caeb120852c1f"
+    },
+    {
+      "root": "source",
+      "path": "tests/phoneWeb.mjs",
+      "size": 2545,
+      "modified_utc": "2026-12-31T11:35:48.541809Z",
+      "sha256": "3640a2ff92b691ead6b61cb4b8d03ea96abfdebeb94a852244d1f95b24adb691"
+    },
+    {
+      "root": "source",
+      "path": "tests/public-link.test.js",
+      "size": 2780,
+      "modified_utc": "2026-12-30T00:53:14.048823Z",
+      "sha256": "785d84657b40a59b92b902144f228601cd6ee748ed96b8e3630d892d3bea2642"
+    },
+    {
+      "root": "source",
+      "path": "tests/rejoin.test.js",
+      "size": 11062,
+      "modified_utc": "2026-12-29T12:11:10.261624Z",
+      "sha256": "581c631e2edf0066bc5c79b4e1e4c2fec0c5e869da8630c809ecf01eb923f9b2"
+    },
+    {
+      "root": "source",
+      "path": "tests/repairView.mjs",
+      "size": 1943,
+      "modified_utc": "2026-12-31T11:35:48.543312Z",
+      "sha256": "a9fb2520e0a04fae6397a74339c7f44b12fc30dc47129243222414baf40051d8"
+    },
+    {
+      "root": "source",
+      "path": "tests/repairs.test.js",
+      "size": 7706,
+      "modified_utc": "2026-12-30T19:19:28.057832Z",
+      "sha256": "bc10a9b90eb53078d25705b4d1487b661bf28c20e78affa0815bb8023a359589"
+    },
+    {
+      "root": "source",
+      "path": "tests/restore.mjs",
+      "size": 2078,
+      "modified_utc": "2026-12-31T00:32:20.329813Z",
+      "sha256": "88f67ffd05cc59dd90fb325f9cc75a8e2d62972f4217bb8de8c2f4c55d720ffe"
+    },
+    {
+      "root": "source",
+      "path": "tests/rewards.test.js",
+      "size": 8500,
+      "modified_utc": "2026-12-30T19:18:11.201673Z",
+      "sha256": "a800dac40ec8b616e728018a4c1dba99d9ffe4beb48e96853e9cc50669c237d3"
+    },
+    {
+      "root": "source",
+      "path": "tests/server.test.js",
+      "size": 12056,
+      "modified_utc": "2026-12-30T00:53:14.531450Z",
+      "sha256": "dd6dd3701caa5a0628c625140303fe0767960b2e60da0c04f80313a9a3f0411c"
+    },
+    {
+      "root": "source",
+      "path": "tests/smoothplay.test.js",
+      "size": 3056,
+      "modified_utc": "2026-12-30T09:09:18.671872Z",
+      "sha256": "b703c44f09916ec403923c760584503cf901d23b3562b0b82f3177c6590cf772"
+    },
+    {
+      "root": "source",
+      "path": "tests/startupCopy.test.js",
+      "size": 3213,
+      "modified_utc": "2026-12-31T01:16:20.149914Z",
+      "sha256": "10c983969f957ee82ee9a88f4e6bd6cec60b9913a8b381135f79c4aa55d3d0f7"
+    },
+    {
+      "root": "source",
+      "path": "tests/substitution.test.js",
+      "size": 11642,
+      "modified_utc": "2026-12-29T12:09:31.307554Z",
+      "sha256": "d0113843fe4cab7e1699744268ce1b8f0ea75c15062fdecbc50410dfe7693244"
+    },
+    {
+      "root": "source",
+      "path": "tests/teams.test.js",
+      "size": 8705,
+      "modified_utc": "2026-12-30T19:17:07.312748Z",
+      "sha256": "b8d13fcfa9019589410f66fd95b19f742292db77f52efa99a1c4d9833108db77"
+    },
+    {
+      "root": "source",
+      "path": "tests/view.mjs",
+      "size": 1734,
+      "modified_utc": "2026-12-31T11:35:48.543312Z",
+      "sha256": "0e131d13e119ffce2cbd53aeb0326d9ba715c76dd9ed82ef47d2ca1780c823a5"
+    },
+    {
+      "root": "source",
+      "path": "tests/warFlow.mjs",
+      "size": 6893,
+      "modified_utc": "2026-12-31T11:38:45.772104Z",
+      "sha256": "382919a7214f304ad3b952742543eea74862433dc5d6ee2f68a12bffceb3d69b"
+    },
+    {
+      "root": "source",
+      "path": "tests/warItems.test.js",
+      "size": 3324,
+      "modified_utc": "2026-12-31T11:33:38.421016Z",
+      "sha256": "6a66f0cf94fff4b6722a0b18fa1d1646deb41a97f6a6fdb0f3ec5af16f5210a7"
+    },
+    {
+      "root": "source",
+      "path": "tests/warProtocol.test.js",
+      "size": 7514,
+      "modified_utc": "2026-12-31T11:35:02.164902Z",
+      "sha256": "34bdd6c07ca15c8dded54cb40fa5844a9d7a2923768c98410776bb3729c0a839"
+    }
+  ],
+  "git": {
+    "branch": "main",
+    "head": "30732cc35d35d842414cca2206a03d2f30d0ad7b",
+    "refs": [
+      "main 30732cc35d35d842414cca2206a03d2f30d0ad7b"
+    ],
+    "changes": [
+      {
+        "change": " M",
+        "path": "worker/accounts.js"
+      },
+      {
+        "change": " M",
+        "path": "worker/battle.js"
+      },
+      {
+        "change": " M",
+        "path": "worker/config.js"
+      },
+      {
+        "change": " M",
+        "path": "worker/engine.js"
+      },
+      {
+        "change": " M",
+        "path": "worker/index.js"
+      },
+      {
+        "change": " M",
+        "path": "worker/room.js"
+      },
+      {
+        "change": "??",
+        "path": "worker/warItems.js"
+      }
+    ],
+    "history": [
+      "30732cc35d35d842414cca2206a03d2f30d0ad7b 2026-12-30T20:33:12-04:00",
+      "6b62daa4cda1d0b9d23bcedd216df5bb6ca17cd9 2026-12-30T15:25:58-04:00",
+      "001ff999439b46b432f5d369d6d2c995464d4d51 2026-12-30T10:18:41-04:00",
+      "163160710d90b7133ce1f4e772b2454a2918e75f 2026-12-30T06:32:04-04:00",
+      "130b448cade34f83bca4060f37a3097a00f91a8c 2026-12-30T05:10:58-04:00",
+      "3f3b64a6231353493bcc2b843c86a24fd559dfa2 2026-12-29T21:08:39-04:00",
+      "f7968555c476dde90a465d6c10e32acf2f87b48b 2026-12-29T21:05:05-04:00"
+    ]
+  },
+  "excluded": {
+    "private_or_links": 3,
+    "generated": [
+      {
+        "root": "source",
+        "path": "checks",
+        "count": 20955,
+        "bytes": 965664865
+      },
+      {
+        "root": "source",
+        "path": "node_modules",
+        "count": 2056,
+        "bytes": 67006195
+      },
+      {
+        "root": "source",
+        "path": "mobile/android/build",
+        "count": 35,
+        "bytes": 2246172096
+      }
+    ],
+    "repositories": [
+      {
+        "root": "cloud",
+        "path": "."
+      }
+    ]
+  }
+}

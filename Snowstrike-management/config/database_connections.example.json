@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "reviewed": "2026-12-31",
+  "policy": "Local metadata only. Keep secrets in their existing protected locations. No automatic connection or synchronization.",
+  "environments": [
+    {
+      "id": "sites",
+      "purpose": "Primary hosted multiplayer, player accounts, inventory, XP and standings.",
+      "connection": "https://snowstrike-arena.relaxedfoal513.chatgpt.site/health for public status only. Worker uses env.DB with the configured Sites SQLite-compatible binding.",
+      "backup": "The existing owner PC runs scheduled signed export requests to the configured service. This management system never submits them.",
+      "status": "The coordinating operator checked public deployment 7 and a successful health response. Production rows, export and schema were not directly queried by management."
+    },
+    {
+      "id": "windows-recovery",
+      "purpose": "Local verified recovery replica for a later VPS transfer.",
+      "connection": "%LOCALAPPDATA%\\Snowstrike\\PlayerData\\Snowstrike.sqlite using read-only immutable mode when idle. The protected owner folder is excluded from management.",
+      "backup": "Snowstrike Player Backup has a boot trigger and a repeating five-minute trigger. Background tools verify downloads and retain rotated changed copies.",
+      "status": "Local receipt, integrity, references, progression structure, transient-table exclusions and scheduled-task settings passed the coordinating operator's check. Boot before sign-in was not observed during this audit."
+    },
+    {
+      "id": "vps-target",
+      "purpose": "Prepared server kit for future cutover and a private persistent SQLite volume.",
+      "connection": "PLAYER_DB identifies the restored file. Container default /data/Snowstrike.sqlite. PUBLIC_ORIGIN identifies the final HTTPS site. Internal port 8818.",
+      "backup": "Future host requires separately arranged tested backups. Use an independent recovery copy for rehearsal.",
+      "status": "Dockerfile, launcher, SQL migrations and released 3.4 kit verified locally. Deployment, persistent volume, active origin and remote access remain unverified."
+    },
+    {
+      "id": "local-preview",
+      "purpose": "Disposable Cloud preview for isolated testing with synthetic data.",
+      "connection": "Cloud scripts/preview.mjs uses an in-memory SQLite database on loopback with drizzle migrations. Default preview port 8817.",
+      "backup": "Disposable only. Keep real player and recovery data outside preview storage.",
+      "status": "Source inspected. This entry does not authorize a preview against live data."
+    },
+    {
+      "id": "management",
+      "purpose": "Separate local development knowledge and search.",
+      "connection": "Snowstrike-management/database/knowledge.sqlite using Python sqlite3.",
+      "backup": "Rebuild from curated material and restore historical knowledge from a protected management checkpoint.",
+      "status": "Local management data only. See the latest health report for current validation."
+    }
+  ]
+}

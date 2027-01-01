@@ -1,0 +1,28 @@
+IDEAS2
+
+1- create throwing timed slider bars to give players a way to control the ball slightly all the way to the left to throw all the way to the left with landing a perfect power shot will send a slight form of a hook shot. **Will upload image of slider design.
+
+2-Character creator, change general colors such as hair, skin, eye, etc. 
+
+3-all pieces of outerware clothing will be a item to be a part of the gear system with clothing related abilities, the following clothing will be included: 
+								Hat     - increase in headshot miss % chance, +
+								Goggles - visual based abilities, +
+								Scarf	- Defensive abilities, +
+								Jacket	- Defensive & Blocking/Reflecting % chance
+								Gloves	- snowball related abilities and stats (Highly  important piece of gear, contains better stats and the most game changing abilities, rarity=.1% for Legendary gear)
+								Pants	- Defensive & stun length reduction (fater rebound speed) 
+								Boots	- Speed & push back reduction and block pushing power & speed(grip)
+**  Gear breakdown is meant as a general format of the kind of abilities and the distribution accross thge gear types. Abilities that can be changed through % or numbers have upgrades levelled as roman numerals from 1-5, with a few Heirloom rarity level gear has abilities with level 6. (heirloom rarity gear WIP)  **
+
+4-Remove hook shot ability, instead pressing the hook key for that direction switches the ball to that sides hand and leans out a bit to peek around corners, the key must be held to remain in the leaned position
+
+5-On preference menu the user can select the characters main throwing hand, left or right.
+
+6-When building snow block walls the block ends should be staggered like layed bricks
+
+7-development of items such as consumables, lasting an entire match or for a limited time when used in-game. These items are also an option to recieve when opening presents.
+
+8-most present openings will contain common lvl rarity gear, and XP Orbs (containing various amounts of xp depending on several factors) players have a much higher chance in recieving an item than all other items
+
+9-add an inventory of 3 "Pocket" slots that appear in-game and can be choosen/changed during ready check. The player can create a default gear setup that persists between games until changed.
+

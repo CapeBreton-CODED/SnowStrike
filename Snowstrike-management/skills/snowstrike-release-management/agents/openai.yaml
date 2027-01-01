@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Release Management"
+  short_description: "Verify and register Snowstrike release packages"
+  default_prompt: "Use $snowstrike-release-management. Check the selected Snowstrike release and preview registration."

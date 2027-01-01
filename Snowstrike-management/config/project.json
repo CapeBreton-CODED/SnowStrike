@@ -1,0 +1,18 @@
+{
+  "name": "Snowstrike",
+  "management_version": "1.0.0",
+  "paths": {
+    "project": "H:\\cbcoded\\GAMING\\Snowstrike",
+    "source": "H:\\cbcoded\\Slopware - Projects\\Software_prompt-AI_Dev\\Snowstrike",
+    "mirror": "H:\\cbcoded\\software\\Software_prompt-AI_Dev\\Snowstrike",
+    "cloud": "H:\\cbcoded\\software\\Software_prompt-AI_Dev\\Snowstrike\\Snowstrike-Cloud",
+    "management": "H:\\cbcoded\\GAMING\\Snowstrike\\Snowstrike-management"
+  },
+  "checkpoint_base": "%LOCALAPPDATA%\\Snowstrike-Management\\checkpoints",
+  "baseline": "20261231-124534",
+  "original_chat": "codex://threads/01a2a922-d160-7ed1-ba98-7e1759cc966d",
+  "shared_history": "https://chatgpt.com/s/cx_6b36483fbe248191823c10e03cc53e63",
+  "game_link": "https://snowstrike-arena.relaxedfoal513.chatgpt.site/",
+  "mode": "preservation",
+  "release_policy": "direct-child-no-overwrite"
+}

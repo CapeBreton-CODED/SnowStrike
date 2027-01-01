@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Regression Testing"
+  short_description: "Compare Snowstrike builds and gameplay baselines"
+  default_prompt: "Use $snowstrike-regression-testing. Compare the current Snowstrike PC build and tests with the checkpoint."

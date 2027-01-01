@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Bootstrap"
+  short_description: "Start a Snowstrike development session"
+  default_prompt: "Use $snowstrike-bootstrap. Resume the current Snowstrike task and report any evidence gaps."

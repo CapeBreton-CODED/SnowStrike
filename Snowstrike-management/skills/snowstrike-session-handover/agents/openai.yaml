@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Session Handover"
+  short_description: "Prepare a compact Snowstrike session handover"
+  default_prompt: "Use $snowstrike-session-handover. Prepare a Snowstrike handover from completed work and verified evidence."

@@ -1,0 +1,33 @@
+{
+  "ok": false,
+  "timestamp": "2026-12-31T16:48:25.015961+00:00",
+  "report": "reports/regression-20261231T164825015961Z.json",
+  "scope": "Disposable PC build, Node fixtures, loopback multiplayer and offline Chrome",
+  "limitations": "No physical devices, hosted matches, production player data or native signing",
+  "tests": {
+    "tests": 147,
+    "pass": 147,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "exit_code": 0
+  },
+  "build": {
+    "Snowstrike.html": {
+      "sha256": "04e3ce0f8bb0623964215baf3f60eb67a4f56770b76134cf6ca1bfd1c2b37346",
+      "matches_existing": true
+    },
+    "SnowstrikeHost.cjs": {
+      "sha256": "5f1ddfc6a1250632e167246c4a5a32aac4dd22869865fbc3f6da2736ee0218f4",
+      "matches_existing": true
+    }
+  },
+  "visual": {},
+  "commands": [
+    "npm run build",
+    "npm test"
+  ],
+  "game_source_version": "3.5.0",
+  "summary": "Could not finish Chrome offline WebGL and War Page checks (RuntimeError). Check local prerequisites."
+}

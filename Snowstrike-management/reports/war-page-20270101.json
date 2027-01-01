@@ -1,0 +1,122 @@
+{
+  "feature": "War Page",
+  "version": "3.5.0",
+  "status": "Verified development build",
+  "ok": true,
+  "scope": "Local game and isolated account service. No public deployment or native release.",
+  "preworkCheckpoint": "20261231-130126-991830",
+  "tests": [
+    {
+      "tasks": [
+        "SS-005",
+        "SS-006"
+      ],
+      "run": "python -B tools/manage.py test",
+      "result": "150 of 150 passed. Rebuilt HTML and Windows host match. All three offline viewports entered battle. Two solo screenshot hashes match migration. The 844 x 390 framing changed after decreasing landscape spacing."
+    },
+    {
+      "tasks": [
+        "SS-006"
+      ],
+      "run": "tests/warProtocol.test.js",
+      "result": "Seven tests included in the Node suite. Both servers, registered levels, team and AI changes, late commands, private acknowledgements, substitution, rematch and legacy compatibility."
+    },
+    {
+      "tasks": [
+        "SS-007"
+      ],
+      "run": "tests/warAccounts.mjs",
+      "result": "1v1 with two disposable accounts, levels 10 and 15 distinct from guest saves, gear changes, remote updates, swaps, renewed readiness, opening battle stats and account cleanup."
+    },
+    {
+      "tasks": [
+        "SS-007",
+        "SS-009",
+        "SS-010"
+      ],
+      "run": "tests/warFlow.mjs",
+      "result": "Two guests and six AI. Seat switch, levels, team HP, five-stat comparison, delayed item confirmation, peer readiness, keyboard focus, 4v4 stats and active items. No scrolling at 844 x 390 and 390 x 844. Picker usable at 320 x 568 and 568 x 320."
+    },
+    {
+      "tasks": [
+        "SS-008"
+      ],
+      "run": "tests/warControls.mjs",
+      "result": "Standard gamepad simulation in a 2v2 loopback room with delayed commands. Offline native-format controller snapshots, emulated touch and focus recovery."
+    },
+    {
+      "tasks": [
+        "SS-009"
+      ],
+      "run": "tests/glacierCup.mjs",
+      "result": "Rivals 19, 43, 67. Three rounds, a saved championship, equipping gear, reloading and a separate hard duel. Temporary one-hit objective configuration."
+    },
+    {
+      "tasks": [
+        "SS-005",
+        "SS-007"
+      ],
+      "run": "tests/online.mjs",
+      "result": "Human-only 1v1, 2v2, 4v4 using two browser profiles plus zero, two or six WebSocket participants. Movement, throws, host transfer and return to lobby."
+    },
+    {
+      "tasks": [
+        "SS-005",
+        "SS-007"
+      ],
+      "run": "tests/coop.mjs",
+      "result": "Two teammates with two AI in 2v2 and six AI in 4v4. Substitution and recovery after network loss and after reload."
+    },
+    {
+      "tasks": [
+        "SS-005"
+      ],
+      "run": "War Page Preview.cmd --no-open and a separate local browser smoke check",
+      "result": "Loopback health and assets served. Snapshot endpoint inaccessible. One guest and seven AI entered 4v4. Across five frames the arena WebGL draw count stayed at 744, changed on resize and advanced from 3177 to 3741 after Start."
+    }
+  ],
+  "conditions": "Cached Playwright Chromium via SS_TEST_BROWSER or equivalent temporary launch settings. Online and co-op suites used reduced rendering scale. No physical controller, phone hardware, public crossplay or native signing checked.",
+  "evidence": [
+    "checks/war35-final-desktop.png",
+    "checks/war35-final-gear.png",
+    "checks/war35-final-landscape.png",
+    "checks/war35-final-portrait.png",
+    "checks/war35-online-match.png",
+    "checks/war35-coop-match.png"
+  ],
+  "baseline": {
+    "missing": 0,
+    "changedInSource": 14,
+    "newInSource": 4,
+    "unchangedCloudGitState": true,
+    "otherAddition": "project/0.26.0 was present before this continuation and was left alone. Migration manifests remain unchanged."
+  },
+  "timestamp": "2027-01-01T14:06:43.568Z",
+  "regression": "reports/regression-20270101T140320898360Z.json",
+  "sha256": {
+    "README.md": "5d8134d6aa806dbfb8bba4a16c355dbcfc20bc827a6481dfe867c6201ac1d146",
+    "Snowstrike.html": "59b6af35f55129aa8d41bfc622e4c33240f2ee8eb29a1ae3f3ad678f5abd0346",
+    "SnowstrikeHost.cjs": "e5d91538da3d648b190eaa88254fd7d3e0a6bab791c3af258efaf754168195bd",
+    "account-service/engine.js": "dad1155a03ae4e5195a5dfe8c9c57cb366ed336cab7abc060a7ad8dbbe32a4d3",
+    "server.mjs": "5b8de26d1fd7df1fc72f3ac9b8671a79a7f8c73374e843136dfb87ccbe7b3ea9",
+    "src/main.js": "f874c6b312fec1e9363b2fa66d06d0db98e02dc43deb55fa3e8ef663b2ac0b03",
+    "src/padmenu.js": "e2f9c5dd6a0dbf9cef5ae4fa26c4422e4cdea62bfc9d92baf860d28f43e514c3",
+    "src/warGear.css": "82277ccc0af0002316853aa6d74e864e5507ad35da397ec1570d994944ed3b06",
+    "src/warGear.js": "9c19efd140452bc1d0ca91d166dc9232e5644a00640255abdf1f098d91959dad",
+    "src/warPage.css": "2d47590032a7eaec485d0784e789ef1f5c8d0d70c436ab9afcd14c93691cf62c",
+    "src/warPage.js": "3771fa77edd4ab3f2dad983f54e71ca52a04516576e212083660f20487142d2c",
+    "tests/server.test.js": "80959c9a18981bbbbedf2abe683c0c244e831314af0ee525c83124fda8b13adb",
+    "tests/warFlow.mjs": "b975e2711b22be565c48e67b45b6b7af9ec8df113245fefc6015fbed185a4b57",
+    "tests/warProtocol.test.js": "8d6952b57176ac22f7cffe54320ed9ec2d8c1aecfd1b0f37c3734c4f240f2c9e",
+    "War Page Preview.cmd": "be30e7dfc52759ef667b52176c0da481571f0d14c2d7dfb0c7177535db60e34f",
+    "preview.mjs": "ddaa25b685c28a7cb22750f2b9d6b76dad4704114239a8f74bb2eff719f5e5a3",
+    "tests/warAccounts.mjs": "367f162b599c262f5e5b0a5bc421301ed7d842ee01c37bfc947fcc601be63589",
+    "tests/warControls.mjs": "8973a8ec6910e27958e8885add0ca2824113ef9d89a1c85ca7c3c5b81bb4fc39",
+    "checks/war35-final-desktop.png": "4b464abbbac9cc0b5da903392f35a8d9a2403824a968b640a098e13a61f63683",
+    "checks/war35-final-gear.png": "4f02f7fe414f2751c525a26a3aaa14632a7e3b3e6775b042ca670737afb5f5f8",
+    "checks/war35-final-landscape.png": "64500ff8dd5430e5f776330151fbc415158e421b81f719bc13f4e28c195d6b51",
+    "checks/war35-final-portrait.png": "95cdc393be653ed6d8b5609958601a6dbada173d365024a4ea31157bbdbc628a",
+    "checks/war35-online-match.png": "52486e4a567be7f3413e815237066a71bf601c708a226c2679ee3f15825729ee",
+    "checks/war35-coop-match.png": "ab97d17cbe9304a663c46ba79c258b4841c82e05f1a82f179bb1d1fe4f8fc094"
+  }
+}

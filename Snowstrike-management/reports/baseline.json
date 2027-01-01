@@ -1,0 +1,75 @@
+{
+  "created": "2026-12-31T16:48:47.280357+00:00",
+  "source_files": 1514,
+  "free_bytes": 95011737600,
+  "source_bytes": 750560358,
+  "archive_bytes": 631127825,
+  "archive_sha256": "1cf8f3a0b0120eb11b526363b3a52e98f844b56e14b7f37a28e0c8673da88ddd",
+  "cloud": {
+    "head": "30732cc35d35d842414cca2206a03d2f30d0ad7b",
+    "branch": "main",
+    "branches": [
+      "main 30732cc35d35d842414cca2206a03d2f30d0ad7b"
+    ],
+    "status": [
+      "M worker/accounts.js",
+      " M worker/battle.js",
+      " M worker/config.js",
+      " M worker/engine.js",
+      " M worker/index.js",
+      " M worker/room.js",
+      "?? worker/warItems.js"
+    ]
+  },
+  "ok": true,
+  "summary": "Isolated restore verified 1514 checkpoint entries and Git history. All 334 manifest entries matched. Disposable build and 147 tests passed.",
+  "timestamp": "2026-12-31T16:48:47.280357+00:00",
+  "commands": [
+    "npm test",
+    "npm run build"
+  ],
+  "test": {
+    "pass": 147,
+    "fail": 0
+  },
+  "rehearsal": "all entries extracted, read and compared outside project",
+  "regression": "reports/regression-20261231T165032132307Z.json",
+  "player": {
+    "ok": true,
+    "recovery": {
+      "ok": true,
+      "checks": {
+        "integrity": true,
+        "references": true,
+        "progress": true,
+        "transient_tables_empty": true,
+        "copy_matches_backup_receipt": true,
+        "unchanged_during_check": true,
+        "recent_success": true
+      },
+      "verified_at": "2026-12-31T16:53:56.059000+00:00",
+      "mode": "local read-only"
+    },
+    "task": {
+      "ok": true,
+      "enabled": true,
+      "boot": true,
+      "interval": true,
+      "unattended": true,
+      "last_ok": true
+    },
+    "hosted_database": "No connection opened"
+  },
+  "site": {
+    "latest_version": 7,
+    "access": "public",
+    "health": "ok",
+    "accounts": 1,
+    "protocol": 3
+  },
+  "historical": {
+    "turn_references": 28,
+    "screenshots": 6,
+    "shared_page_text": false
+  }
+}

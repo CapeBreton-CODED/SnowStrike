@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "type": "ASSET",
+  "created_utc": "2026-12-31T16:48:12.024654Z",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "root": "mirror",
+      "path": "Battle.png",
+      "size": 1122172,
+      "modified_utc": "2026-12-29T12:12:15.868889Z",
+      "sha256": "e4c03c88ae9f276fe19d7010bb71bffc19bca56e82fdc515cc47e84ccc178af8"
+    },
+    {
+      "root": "mirror",
+      "path": "Controller.png",
+      "size": 340328,
+      "modified_utc": "2026-12-29T20:01:28.084806Z",
+      "sha256": "44b2824982412bee81204674b89e13afb750d643bf572a3b6ecb098a58c662dd"
+    },
+    {
+      "root": "mirror",
+      "path": "Lobby.png",
+      "size": 504740,
+      "modified_utc": "2026-12-29T12:14:23.998616Z",
+      "sha256": "da700fa59b96e6c67e227e537c58cc3f204e9607c5e26a63f2ea2f391a81021d"
+    },
+    {
+      "root": "mirror",
+      "path": "Local-WiFi.png",
+      "size": 1645,
+      "modified_utc": "2026-12-29T20:06:51.974777Z",
+      "sha256": "c036149afc760743895140da4843ba0b7fdb7e4a11a6e9bcc47a21eba18b14f5"
+    },
+    {
+      "root": "mirror",
+      "path": "Portrait.png",
+      "size": 1103162,
+      "modified_utc": "2026-12-29T20:05:50.630538Z",
+      "sha256": "7329d4a7bdbc78b22aa0fdf32a8c7c4d95bd7ca574b9086884fb2312ee7ec132"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike-Cloud.png",
+      "size": 2819,
+      "modified_utc": "2026-12-30T01:06:53.590833Z",
+      "sha256": "0620af1e2ff5049f32f266b0caa7ac11545b9c1f0a9113833e084320c7df03fb"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike-Online.png",
+      "size": 3163,
+      "modified_utc": "2026-12-30T00:50:43.973035Z",
+      "sha256": "56b23a6bd4762b61c8d9f0b3352b92a04477a19879205a8e41c6463796606456"
+    },
+    {
+      "root": "mirror",
+      "path": "Snowstrike.png",
+      "size": 770336,
+      "modified_utc": "2026-12-29T11:59:18.410633Z",
+      "sha256": "e66672b357bc6deaecc80b69e7ca41510ce771c6bfca2d08440cf4828410b2a6"
+    },
+    {
+      "root": "mirror",
+      "path": "Touch.png",
+      "size": 1203204,
+      "modified_utc": "2026-12-29T20:05:50.628537Z",
+      "sha256": "92642aaea7eb3eec49aa4d01058f0ea19509719c27653bbb64b87a038338c5dd"
+    },
+    {
+      "root": "mirror",
+      "path": "v1-offline/Battle.png",
+      "size": 1010367,
+      "modified_utc": "2026-12-28T23:06:27.817921Z",
+      "sha256": "f4442b0fe1f536b0f82bd1aad6ce7656ffc7e0148562836d16d265a51fffda93"
+    },
+    {
+      "root": "mirror",
+      "path": "v1-offline/Snowstrike.png",
+      "size": 764466,
+      "modified_utc": "2026-12-28T23:06:18.223496Z",
+      "sha256": "1762093a1dbbb4fcb7d640f7151a7054ca8d6bfcc4cee346fe16b120f8692278"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/Battle.png",
+      "size": 674060,
+      "modified_utc": "2026-12-29T11:59:14.027389Z",
+      "sha256": "d9e01fb23ea83bf09f545c79c0ff31c18b1dd6036b4032ca93c94f8b27b94351"
+    },
+    {
+      "root": "mirror",
+      "path": "v2-online/Lobby.png",
+      "size": 302771,
+      "modified_utc": "2026-12-29T11:59:13.239070Z",
+      "sha256": "7dcaadd532c7aa1c254695f75beec6f4ce2327e549b7e3d9c0f104c5854cdf36"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/Battle.png",
+      "size": 1122172,
+      "modified_utc": "2026-12-29T12:12:15.868889Z",
+      "sha256": "e4c03c88ae9f276fe19d7010bb71bffc19bca56e82fdc515cc47e84ccc178af8"
+    },
+    {
+      "root": "mirror",
+      "path": "v2.1-coop/Lobby.png",
+      "size": 504740,
+      "modified_utc": "2026-12-29T12:14:23.998616Z",
+      "sha256": "da700fa59b96e6c67e227e537c58cc3f204e9607c5e26a63f2ea2f391a81021d"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snow-layers-phone.png",
+      "size": 395756,
+      "modified_utc": "2026-12-30T10:32:39.474949Z",
+      "sha256": "b2a5b7c06877c2bcd8288a85d1bbafbae92478884b96d005db763769514b7ba3"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snow-layers.png",
+      "size": 864983,
+      "modified_utc": "2026-12-30T10:31:53.575257Z",
+      "sha256": "c09f1100b976e623a1fb84ece39ded544cf6a6312175665372b21f78abc856fb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1.1/Snowstrike-Cloud.png",
+      "size": 2819,
+      "modified_utc": "2026-12-30T10:33:54.417071Z",
+      "sha256": "0620af1e2ff5049f32f266b0caa7ac11545b9c1f0a9113833e084320c7df03fb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.1/Snowstrike-Cloud.png",
+      "size": 2819,
+      "modified_utc": "2026-12-30T09:12:22.899544Z",
+      "sha256": "0620af1e2ff5049f32f266b0caa7ac11545b9c1f0a9113833e084320c7df03fb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/AI Difficulty.png",
+      "size": 177283,
+      "modified_utc": "2026-12-30T14:16:00.913323Z",
+      "sha256": "14496c9d2b08fb7115e1e1dc7a4f486c4f968afeca11bb55eb99e0240d2e7c7d"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Glacier Cup.png",
+      "size": 178565,
+      "modified_utc": "2026-12-30T14:19:05.745454Z",
+      "sha256": "2e0f7092c5af72cd949c0c0e07b887a9070a96f74820fad5811d267369fd6767"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Main Menu.png",
+      "size": 762753,
+      "modified_utc": "2026-12-30T14:19:05.743454Z",
+      "sha256": "f1ec0ff88b6decec575f278808e94f9a8b6c0ab853e3a9c3329402c5707734dd"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snow Refill.png",
+      "size": 912237,
+      "modified_utc": "2026-12-30T14:20:37.684137Z",
+      "sha256": "136b973cb37fe458f5135a65a599607ba418990e7e11930c1c515d2ad430282a"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Snowstrike-Cloud.png",
+      "size": 2819,
+      "modified_utc": "2026-12-30T14:19:05.735452Z",
+      "sha256": "0620af1e2ff5049f32f266b0caa7ac11545b9c1f0a9113833e084320c7df03fb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.2/Tactical Map.png",
+      "size": 850256,
+      "modified_utc": "2026-12-30T14:20:38.027254Z",
+      "sha256": "06e7e3737e668860281d88fe35d52d42cb57a460d6662bc2263d2b537226c92e"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Chest Odds.png",
+      "size": 177835,
+      "modified_utc": "2026-12-30T19:26:16.076896Z",
+      "sha256": "42152c9674a9f84ed01d145d15a41b009e441d3919687a7b4a4dc984d6ed418f"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Heirloom.png",
+      "size": 186572,
+      "modified_utc": "2026-12-30T19:26:16.078896Z",
+      "sha256": "d9561fe157aa6eabfcd7e1eca2cfa4d08155ea6cc0edf0780e8eb6e9329342b8"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Locker.png",
+      "size": 742528,
+      "modified_utc": "2026-12-30T19:26:16.077896Z",
+      "sha256": "c7943707a7d40c969918a6a0fe911d36d23354d1ecf6b52071649deb46862b84"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Main Menu.png",
+      "size": 762325,
+      "modified_utc": "2026-12-30T19:26:16.074895Z",
+      "sha256": "354f28842a19e8c789ae0ab8f991bf4a8138b7ee1c23d3bb7ea4f345f96d6334"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Repair.png",
+      "size": 697864,
+      "modified_utc": "2026-12-30T19:26:16.081897Z",
+      "sha256": "d10a75d9ba34e476ddd80180a2c616377c6ac2d165254a68942215990e4645e9"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Snowstrike-Cloud.png",
+      "size": 2819,
+      "modified_utc": "2026-12-30T19:26:16.065893Z",
+      "sha256": "0620af1e2ff5049f32f266b0caa7ac11545b9c1f0a9113833e084320c7df03fb"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.3/Stats.png",
+      "size": 163735,
+      "modified_utc": "2026-12-30T19:26:16.079896Z",
+      "sha256": "78b7abb5234c9556622cdc0d689c6042ff9082ab6a897a1f80338f3565f6b1a8"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Account.png",
+      "size": 472312,
+      "modified_utc": "2026-12-31T00:35:13.230940Z",
+      "sha256": "9140433d6bdb775d0043ed7dd2f9c92fd6e1cdb1fff1c2e8ebb17a87fa250386"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Phone Account.png",
+      "size": 159436,
+      "modified_utc": "2026-12-31T00:35:13.232000Z",
+      "sha256": "680212aba1bd269f8441d1fe311f6468a78397109873a6219dbd1b34ab7e4b65"
+    },
+    {
+      "root": "project",
+      "path": "Snowstrike 3.4/Snowstrike-Cloud.png",
+      "size": 2819,
+      "modified_utc": "2026-12-31T00:35:12.975823Z",
+      "sha256": "0620af1e2ff5049f32f266b0caa7ac11545b9c1f0a9113833e084320c7df03fb"
+    },
+    {
+      "root": "source",
+      "path": "assets/effects.wav",
+      "size": 2304044,
+      "modified_utc": "2026-12-24T17:46:37.552068Z",
+      "sha256": "725ecfde5939dd4086daf5a42d15275775062e7278ecff7275da6c4fa5bcdad0"
+    },
+    {
+      "root": "source",
+      "path": "assets/music-12s-fbbdd1b0eaef.dat",
+      "size": 164170,
+      "modified_utc": "2026-12-24T17:46:38.129605Z",
+      "sha256": "a9dea9255f782386f404e6c62265e061a8598a68b0971a8ae2bb3d478ea3e202"
+    },
+    {
+      "root": "source",
+      "path": "assets/music-12s-fbbdd1b0eaef.wav",
+      "size": 2304044,
+      "modified_utc": "2026-12-24T17:46:37.552068Z",
+      "sha256": "725ecfde5939dd4086daf5a42d15275775062e7278ecff7275da6c4fa5bcdad0"
+    },
+    {
+      "root": "source",
+      "path": "mobile/icons/icon-1024.png",
+      "size": 346699,
+      "modified_utc": "2026-12-29T12:40:36.066585Z",
+      "sha256": "df680794d51cfd16cd4ed2d1f0f2f8f5d4ab7bcb855ce9aa1f05134b2b58cb8a"
+    },
+    {
+      "root": "source",
+      "path": "mobile/icons/icon-180.png",
+      "size": 25323,
+      "modified_utc": "2026-12-29T12:40:36.227628Z",
+      "sha256": "5818843dc2caa5cd794d7dc22d192f4c2028653b774b01dd89ecaabc834945a7"
+    },
+    {
+      "root": "source",
+      "path": "mobile/icons/icon-192.png",
+      "size": 27918,
+      "modified_utc": "2026-12-29T12:40:36.181115Z",
+      "sha256": "fe2e3eacc450861bbb100b2a9bcb84631d713f5a5776511fac92cc88a1794a9b"
+    },
+    {
+      "root": "source",
+      "path": "mobile/icons/icon-512.png",
+      "size": 117396,
+      "modified_utc": "2026-12-29T12:40:36.140106Z",
+      "sha256": "289dba6137c9bbbbcb2557266ae308dd7395c4dc216c506e63c8e37ab17878e7"
+    },
+    {
+      "root": "source",
+      "path": "mobile/ios/Snowstrike/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "size": 346699,
+      "modified_utc": "2026-12-29T12:40:36.066585Z",
+      "sha256": "df680794d51cfd16cd4ed2d1f0f2f8f5d4ab7bcb855ce9aa1f05134b2b58cb8a"
+    }
+  ]
+}

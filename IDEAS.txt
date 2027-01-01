@@ -1,0 +1,44 @@
+            *****************  IDEAS  *********************					  
+
+1. Persistant player accounts - saving gear, W/L ratio, stats, preferences and progression.
+
+2. camera view with the top of the snowman in view to monitor the health remaining,  
+
+3. experience gained to increase player stats and unlocking abilities or upgrades by purchasing them
+
+4.[[ any changes in the health of the snowmen are viually represented onscreen by numbers indicating the type and amount of changes, the number slowly pops up and floats down dissaperaing after 2 seconds. Any damage inflicted are red numbers with a minus "-1, -2, etc.." as well as any healing recieved are green numbers with a plus sign "+1, +2, etc...". ]]
+
+4-- Any Damage or healing are displayed onscreen as bouncing numbers, similar to other popular games where damage and healing are gameplay mechanics
+
+5. Players gain levels while playing (winning matches, preforming special moves completing "quests" [reffered to as tasks])
+
+6. matchmaking based on general time played,, player level, W/L Ratio and the following stats that are not viewable by the player  time played against certian AI difficulty levelgear score(not yet implemented)
+
+7. Add multiplayer tournaments so me and my friends can team up in 2v2 and 4v4 tournaments against increasingly difficult AI teams, with better loot presents for winning the championship.
+
+8(a). during a tournament every 5 levels spawns a "Boss" Snowman with higher health, greater defense and special abilities. The Boss snowmen have different models, the regular snowmen already in-game remain the same, the boss snowman has a more menacing, with a darker theme and a 15% increase in size.
+
+8(b). the "Boss" level still spawns the AI bots only their difficulty remains the same as in level 4, the difficulty is increased again at level 6.
+(
+lvl 1 - AI Diff 1, 
+lvl 2 - AI Diff 2, 
+lvl 3 - AI Diff 3, 
+lvl 4 - AI Diff 4, 
+lvl 5 - BOSS - AI Diff 4, 
+lvl 6 - AI Diff 5, 
+lvl 7 - AI Diff 6, 
+lvl 8 - AI Diff 7, 
+lvl 9 - AI Diff 8, 
+lvl 10 - BOSS - AI Diff 8, 
+lvl 11 - AI Diff 9, 
+lvl 12 - AI Diff 10,
+lvl 12 - AI Diff 11, 
+lvl 13 - AI Diff 12, 
+lvl 14 - AI Diff 13, 
+lvl 15 - BOSS - AI Diff 13
+Final  - Dual-Boss - AI Diff 15 - 2(1v1),3(2v2),5(4v4) bots {If possible have the Final Boss Map have the field increased by 2 rows of tiles on each side}
+)
+
+9. on match win there are 3 - 5 Presents (depending on Team size 1v1=3 - 2v2=4 - 4v4=5) dropped on the game field and each player has to pick one.
+
+10. When presents are opened a brilliant visually appealing and slightly industry standard beam of light becoming brighter and bigger as the lids slowly opens and the cascading light pours out initially hiding the item, the item rises from the light displaying the item as it spins around slowly, if the item contains stats they are listed to the right of the item and all the items have information is located in a transparent box explaining item details. Legendary items have a bigger more elaborate lighten display, VERY IMPORTANT - ALL PRESENTS MUST LOOK IDENTICAL OTHER THAN THE COLOR SCHEME (BOW & BOX) CHOOSEN RANDOMLY WITH NO ASSOCIATION WITH THE ITEM THAT WILL SPAWN

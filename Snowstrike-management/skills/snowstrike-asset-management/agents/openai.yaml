@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowstrike Asset Management"
+  short_description: "Inspect asset integrity and duplicate files"
+  default_prompt: "Use $snowstrike-asset-management. Identify byte-identical Snowstrike assets without deleting anything."
